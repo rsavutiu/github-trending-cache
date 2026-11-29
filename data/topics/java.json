@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-28T12:57:16Z",
+  "generatedAt": "2026-11-29T13:18:38Z",
   "topic": "java",
-  "totalCount": 10,
+  "totalCount": 11,
   "repos": [
     {
       "id": "1473660810",
@@ -9,7 +9,7 @@
       "nameWithOwner": "abdelhameedkhaled55-droid/craft-cards-mod",
       "description": "Craft Cards Mod: Multiplayer Card Games for Minecraft 1.21.1 NeoForge",
       "url": "https://github.com/abdelhameedkhaled55-droid/craft-cards-mod",
-      "stargazerCount": 175,
+      "stargazerCount": 213,
       "forkCount": 0,
       "languageName": "HTML",
       "languageColor": null,
@@ -17,7 +17,7 @@
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/355740277?v=4",
       "ownerType": "User",
       "createdAt": "2026-11-26T20:51:06Z",
-      "updatedAt": "2026-11-28T12:51:54Z",
+      "updatedAt": "2026-11-28T15:37:36Z",
       "licenseName": "MIT",
       "topics": [
         "automation",
@@ -46,7 +46,7 @@
       "nameWithOwner": "blanka-alt/-ai-thesis-writing-platform",
       "description": "💥AI论文系统 / AI论文写作平台源码：AI论文、毕业论文、AI写作、智能写作、写作系统、论文系统源码。Vue+SpringBoot+Django；支持OEM白标/商户加盟。",
       "url": "https://github.com/blanka-alt/-ai-thesis-writing-platform",
-      "stargazerCount": 106,
+      "stargazerCount": 144,
       "forkCount": 0,
       "languageName": null,
       "languageColor": null,
@@ -54,7 +54,7 @@
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/361154515?v=4",
       "ownerType": "User",
       "createdAt": "2026-11-25T13:43:01Z",
-      "updatedAt": "2026-11-28T12:47:38Z",
+      "updatedAt": "2026-11-29T12:32:45Z",
       "licenseName": null,
       "topics": [
         "academic-writing",
@@ -86,7 +86,7 @@
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/205771791?v=4",
       "ownerType": "User",
       "createdAt": "2026-11-25T13:37:56Z",
-      "updatedAt": "2026-11-28T11:39:41Z",
+      "updatedAt": "2026-11-29T05:00:43Z",
       "licenseName": "MIT",
       "topics": [
         "ai-assisted-learning",
@@ -106,6 +106,34 @@
         "vue3"
       ],
       "openIssuesCount": 1,
+      "closedIssuesCount": 0
+    },
+    {
+      "id": "1475834095",
+      "name": "elara",
+      "nameWithOwner": "atp-mipt/elara",
+      "description": "A JUnit Platform test engine for comparison testing. Run Jupiter tests against multiple implementations and see each implementation's result for every input.",
+      "url": "https://github.com/atp-mipt/elara",
+      "stargazerCount": 11,
+      "forkCount": 0,
+      "languageName": "Java",
+      "languageColor": null,
+      "ownerLogin": "atp-mipt",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/73440235?v=4",
+      "ownerType": "Organization",
+      "createdAt": "2026-11-28T17:32:28Z",
+      "updatedAt": "2026-11-29T09:29:59Z",
+      "licenseName": "Apache-2.0",
+      "topics": [
+        "comparison-testing",
+        "java",
+        "junit-jupiter",
+        "junit-platform",
+        "junit6",
+        "oracle-testing",
+        "test-engine"
+      ],
+      "openIssuesCount": 0,
       "closedIssuesCount": 0
     },
     {
@@ -135,6 +163,30 @@
         "processing"
       ],
       "openIssuesCount": 0,
+      "closedIssuesCount": 0
+    },
+    {
+      "id": "1470307739",
+      "name": "Shimeji-Snow",
+      "nameWithOwner": "SpRiseChen/Shimeji-Snow",
+      "description": "Shimeji Snow 是基于 Shimeji-ee 重构的 Windows 桌宠，开箱即用，无需安装 Java。支持多角色陪伴、互动养成与健康提醒，适配多显示器，并可通过 Mod、插件和角色制作工具打造专属桌面伙伴。",
+      "url": "https://github.com/SpRiseChen/Shimeji-Snow",
+      "stargazerCount": 10,
+      "forkCount": 0,
+      "languageName": "Java",
+      "languageColor": null,
+      "ownerLogin": "SpRiseChen",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/91538351?v=4",
+      "ownerType": "User",
+      "createdAt": "2026-11-24T14:48:09Z",
+      "updatedAt": "2026-11-29T08:43:35Z",
+      "licenseName": "BSD-3-Clause",
+      "topics": [
+        "java",
+        "shimeji-ee",
+        "snowbreak"
+      ],
+      "openIssuesCount": 1,
       "closedIssuesCount": 0
     },
     {
@@ -177,15 +229,15 @@
       "nameWithOwner": "abhishekgoyal17/one-stop-low-level-design-resource",
       "description": "One-stop Low-Level Design roadmap: OOP, SOLID, design patterns, UML, concurrency and LLD interview problems, in the right order.",
       "url": "https://github.com/abhishekgoyal17/one-stop-low-level-design-resource",
-      "stargazerCount": 7,
-      "forkCount": 2,
+      "stargazerCount": 9,
+      "forkCount": 3,
       "languageName": null,
       "languageColor": null,
       "ownerLogin": "abhishekgoyal17",
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/54363912?v=4",
       "ownerType": "User",
       "createdAt": "2026-11-26T17:20:12Z",
-      "updatedAt": "2026-11-28T08:18:36Z",
+      "updatedAt": "2026-11-28T21:34:37Z",
       "licenseName": "NOASSERTION",
       "topics": [
         "concurrency",
@@ -201,6 +253,47 @@
         "uml"
       ],
       "openIssuesCount": 0,
+      "closedIssuesCount": 0
+    },
+    {
+      "id": "1473545889",
+      "name": "Eclipse-2",
+      "nameWithOwner": "somilkhan/Eclipse-2",
+      "description": "Eclipse 2: privacy, downloads and feed tools for Instagram as an LSPosed module. GPL-3.0. Continuation of InstaEclipse.",
+      "url": "https://github.com/somilkhan/Eclipse-2",
+      "stargazerCount": 7,
+      "forkCount": 3,
+      "languageName": "Java",
+      "languageColor": null,
+      "ownerLogin": "somilkhan",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/81418397?v=4",
+      "ownerType": "User",
+      "createdAt": "2026-11-26T18:40:16Z",
+      "updatedAt": "2026-11-28T20:28:30Z",
+      "licenseName": "GPL-3.0",
+      "topics": [
+        "adblock",
+        "android",
+        "android-mod",
+        "dexkit",
+        "ghost-mode",
+        "instaeclipse",
+        "instagram",
+        "instagram-downloader",
+        "instagram-mod",
+        "java",
+        "lspatch",
+        "lsposed",
+        "lsposed-module",
+        "magisk",
+        "privacy",
+        "reels-downloader",
+        "root",
+        "story-downloader",
+        "xposed",
+        "xposed-module"
+      ],
+      "openIssuesCount": 2,
       "closedIssuesCount": 0
     },
     {
@@ -233,30 +326,6 @@
       "closedIssuesCount": 0
     },
     {
-      "id": "1470307739",
-      "name": "Shimeji-Snow",
-      "nameWithOwner": "SpRiseChen/Shimeji-Snow",
-      "description": "Shimeji Snow 是基于 Shimeji-ee 重构的 Windows 桌宠，开箱即用，无需安装 Java。支持多角色陪伴、互动养成与健康提醒，适配多显示器，并可通过 Mod、插件和角色制作工具打造专属桌面伙伴。",
-      "url": "https://github.com/SpRiseChen/Shimeji-Snow",
-      "stargazerCount": 6,
-      "forkCount": 0,
-      "languageName": "Java",
-      "languageColor": null,
-      "ownerLogin": "SpRiseChen",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/91538351?v=4",
-      "ownerType": "User",
-      "createdAt": "2026-11-24T14:48:09Z",
-      "updatedAt": "2026-11-28T12:02:48Z",
-      "licenseName": "BSD-3-Clause",
-      "topics": [
-        "java",
-        "shimeji-ee",
-        "snowbreak"
-      ],
-      "openIssuesCount": 0,
-      "closedIssuesCount": 0
-    },
-    {
       "id": "1471674962",
       "name": "udp-aim",
       "nameWithOwner": "cos30lll/udp-aim",
@@ -282,47 +351,6 @@
         "zstd"
       ],
       "openIssuesCount": 0,
-      "closedIssuesCount": 0
-    },
-    {
-      "id": "1473545889",
-      "name": "Eclipse-2",
-      "nameWithOwner": "somilkhan/Eclipse-2",
-      "description": "Eclipse 2: privacy, downloads and feed tools for Instagram as an LSPosed module. GPL-3.0. Continuation of InstaEclipse.",
-      "url": "https://github.com/somilkhan/Eclipse-2",
-      "stargazerCount": 6,
-      "forkCount": 1,
-      "languageName": "Java",
-      "languageColor": null,
-      "ownerLogin": "somilkhan",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/81418397?v=4",
-      "ownerType": "User",
-      "createdAt": "2026-11-26T18:40:16Z",
-      "updatedAt": "2026-11-28T09:01:52Z",
-      "licenseName": "GPL-3.0",
-      "topics": [
-        "adblock",
-        "android",
-        "android-mod",
-        "dexkit",
-        "ghost-mode",
-        "instaeclipse",
-        "instagram",
-        "instagram-downloader",
-        "instagram-mod",
-        "java",
-        "lspatch",
-        "lsposed",
-        "lsposed-module",
-        "magisk",
-        "privacy",
-        "reels-downloader",
-        "root",
-        "story-downloader",
-        "xposed",
-        "xposed-module"
-      ],
-      "openIssuesCount": 2,
       "closedIssuesCount": 0
     }
   ]

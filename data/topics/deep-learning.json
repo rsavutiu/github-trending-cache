@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-28T12:57:16Z",
+  "generatedAt": "2026-11-29T13:18:38Z",
   "topic": "deep-learning",
-  "totalCount": 4,
+  "totalCount": 3,
   "repos": [
     {
       "id": "1474588528",
@@ -17,7 +17,7 @@
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/360289804?v=4",
       "ownerType": "User",
       "createdAt": "2026-11-27T15:17:56Z",
-      "updatedAt": "2026-11-28T10:59:06Z",
+      "updatedAt": "2026-11-28T20:15:02Z",
       "licenseName": "MIT",
       "topics": [
         "amd",
@@ -41,47 +41,6 @@
         "windows"
       ],
       "openIssuesCount": 0,
-      "closedIssuesCount": 0
-    },
-    {
-      "id": "1467922496",
-      "name": "fishid-studio",
-      "nameWithOwner": "viniciusscience/fishid-studio",
-      "description": "Open-source Computer Vision & Deep Learning platform for Marine Fish Identification, Fisheries Electronic Monitoring (EM), Video Tracking (ByteTrack + SAM 2) & Biometry | Visão Computacional e Monitoramento Pesqueiro",
-      "url": "https://github.com/viniciusscience/fishid-studio",
-      "stargazerCount": 36,
-      "forkCount": 17,
-      "languageName": "Python",
-      "languageColor": null,
-      "ownerLogin": "viniciusscience",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/91754606?v=4",
-      "ownerType": "User",
-      "createdAt": "2026-11-22T19:41:30Z",
-      "updatedAt": "2026-11-28T12:57:46Z",
-      "licenseName": "MIT",
-      "topics": [
-        "bytetrack",
-        "computer-vision",
-        "conservation-tech",
-        "convnext",
-        "deep-learning",
-        "electronic-monitoring",
-        "explainable-ai",
-        "fastapi",
-        "fish-identification",
-        "fisheries",
-        "grad-cam",
-        "image-segmentation",
-        "machine-learning",
-        "marine-biology",
-        "object-tracking",
-        "open-science",
-        "python",
-        "sam2",
-        "sdg14",
-        "streamlit"
-      ],
-      "openIssuesCount": 102,
       "closedIssuesCount": 0
     },
     {

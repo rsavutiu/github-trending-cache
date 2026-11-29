@@ -1,38 +1,6 @@
 {
-  "generatedAt": "2026-11-28T12:57:16Z",
+  "generatedAt": "2026-11-29T13:18:38Z",
   "topic": "data-science",
-  "totalCount": 1,
-  "repos": [
-    {
-      "id": "1468069924",
-      "name": "splink-field-guide",
-      "nameWithOwner": "embersilk-labs/splink-field-guide",
-      "description": "A field guide to record linkage with Splink, with a runnable local example",
-      "url": "https://github.com/embersilk-labs/splink-field-guide",
-      "stargazerCount": 10,
-      "forkCount": 0,
-      "languageName": "Python",
-      "languageColor": null,
-      "ownerLogin": "embersilk-labs",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/295649317?v=4",
-      "ownerType": "Organization",
-      "createdAt": "2026-11-22T23:06:19Z",
-      "updatedAt": "2026-11-22T23:23:12Z",
-      "licenseName": "MIT",
-      "topics": [
-        "data-matching",
-        "data-science",
-        "deduplication",
-        "duckdb",
-        "entity-resolution",
-        "fuzzy-matching",
-        "python",
-        "record-linkage",
-        "splink",
-        "tutorial"
-      ],
-      "openIssuesCount": 0,
-      "closedIssuesCount": 0
-    }
-  ]
+  "totalCount": 0,
+  "repos": []
 }
