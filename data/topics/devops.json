@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-29T13:18:38Z",
+  "generatedAt": "2026-11-30T15:20:28Z",
   "topic": "devops",
-  "totalCount": 4,
+  "totalCount": 3,
   "repos": [
     {
       "id": "1473740276",
@@ -40,32 +40,6 @@
         "teams"
       ],
       "openIssuesCount": 0,
-      "closedIssuesCount": 0
-    },
-    {
-      "id": "1468975879",
-      "name": "kubelearn",
-      "nameWithOwner": "joesabbagh1/kubelearn",
-      "description": "Every layer, from packet to pod. An interactive explainer that plays out what a Kubernetes cluster does, event by event.",
-      "url": "https://github.com/joesabbagh1/kubelearn",
-      "stargazerCount": 49,
-      "forkCount": 13,
-      "languageName": "TypeScript",
-      "languageColor": null,
-      "ownerLogin": "joesabbagh1",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/70956839?v=4",
-      "ownerType": "User",
-      "createdAt": "2026-11-23T15:54:15Z",
-      "updatedAt": "2026-11-27T11:56:55Z",
-      "licenseName": "MIT",
-      "topics": [
-        "devops",
-        "interactive",
-        "k8s",
-        "kubernetes",
-        "learning"
-      ],
-      "openIssuesCount": 2,
       "closedIssuesCount": 0
     },
     {

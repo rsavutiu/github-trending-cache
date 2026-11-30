@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T13:18:38Z",
+  "generatedAt": "2026-11-30T15:20:28Z",
   "topic": "web",
   "totalCount": 1,
   "repos": [
@@ -9,7 +9,7 @@
       "nameWithOwner": "Aashish-po/clip-grid",
       "description": "Local-first AI clip generator that turns long videos and live streams into captioned 9:16 shorts with automated, policy-controlled publishing.",
       "url": "https://github.com/Aashish-po/clip-grid",
-      "stargazerCount": 38,
+      "stargazerCount": 49,
       "forkCount": 0,
       "languageName": "Python",
       "languageColor": null,
@@ -17,7 +17,7 @@
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/161148464?v=4",
       "ownerType": "User",
       "createdAt": "2026-11-28T05:04:16Z",
-      "updatedAt": "2026-11-29T13:17:34Z",
+      "updatedAt": "2026-11-30T12:39:36Z",
       "licenseName": "MIT",
       "topics": [
         "ffmpeg",
