@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-01T22:33:48Z",
+  "generatedAt": "2026-12-03T03:45:00Z",
   "topic": "devops",
-  "totalCount": 2,
+  "totalCount": 5,
   "repos": [
     {
       "id": "1477241619",
@@ -33,6 +33,74 @@
       "closedIssuesCount": 0
     },
     {
+      "id": "1479079290",
+      "name": "josjis",
+      "nameWithOwner": "mroyyan/josjis",
+      "description": "Blazingly light, security-first server panel that installs empty. One Go binary, 2FA, tamper-evident audit log, runs on a 256 MB VPS.",
+      "url": "https://github.com/mroyyan/josjis",
+      "stargazerCount": 17,
+      "forkCount": 2,
+      "languageName": "Go",
+      "languageColor": null,
+      "ownerLogin": "mroyyan",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/22737421?v=4",
+      "ownerType": "User",
+      "createdAt": "2026-12-01T09:21:31Z",
+      "updatedAt": "2026-12-03T03:35:53Z",
+      "licenseName": "AGPL-3.0",
+      "topics": [
+        "devops",
+        "hosting-panel",
+        "security",
+        "self-hosted",
+        "server-panel",
+        "sysadmin"
+      ],
+      "openIssuesCount": 0,
+      "closedIssuesCount": 0
+    },
+    {
+      "id": "1479160838",
+      "name": "agent-skills",
+      "nameWithOwner": "beginwithu/agent-skills",
+      "description": "Agent Skills Collection for Claude Code, Cursor, Codex, Gemini CLI, and Antigravity.",
+      "url": "https://github.com/beginwithu/agent-skills",
+      "stargazerCount": 11,
+      "forkCount": 2,
+      "languageName": "Python",
+      "languageColor": null,
+      "ownerLogin": "beginwithu",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/219140648?v=4",
+      "ownerType": "User",
+      "createdAt": "2026-12-01T10:35:20Z",
+      "updatedAt": "2026-12-02T16:04:23Z",
+      "licenseName": "MIT",
+      "topics": [
+        "agent",
+        "agent-skill",
+        "agent-skills",
+        "agents",
+        "ai-agents",
+        "antigravity",
+        "claude-code",
+        "claude-skills",
+        "codex",
+        "coding-agents",
+        "cursor",
+        "devops",
+        "gemini-cli",
+        "image-generation",
+        "linux",
+        "server-maintenance",
+        "skill-md",
+        "software-engineering",
+        "sre",
+        "video-generation"
+      ],
+      "openIssuesCount": 0,
+      "closedIssuesCount": 0
+    },
+    {
       "id": "1475533633",
       "name": "mindlayer",
       "nameWithOwner": "miladinovst/mindlayer",
@@ -59,6 +127,38 @@
         "security"
       ],
       "openIssuesCount": 0,
+      "closedIssuesCount": 0
+    },
+    {
+      "id": "1479506659",
+      "name": "runbox",
+      "nameWithOwner": "bigbadbyte/runbox",
+      "description": "Single-use, sandboxed GitHub Actions runners on one host. A Go daemon, Docker and Sysbox. No Kubernetes. Apache-2.0.",
+      "url": "https://github.com/bigbadbyte/runbox",
+      "stargazerCount": 6,
+      "forkCount": 0,
+      "languageName": "Go",
+      "languageColor": null,
+      "ownerLogin": "bigbadbyte",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/183804191?v=4",
+      "ownerType": "Organization",
+      "createdAt": "2026-12-01T15:29:51Z",
+      "updatedAt": "2026-12-02T16:33:41Z",
+      "licenseName": "Apache-2.0",
+      "topics": [
+        "bare-metal",
+        "ci-cd",
+        "devops",
+        "docker",
+        "github-actions",
+        "go",
+        "golang",
+        "prometheus",
+        "sandbox",
+        "self-hosted-runners",
+        "sysbox"
+      ],
+      "openIssuesCount": 1,
       "closedIssuesCount": 0
     }
   ]
