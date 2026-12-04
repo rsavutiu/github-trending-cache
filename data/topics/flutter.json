@@ -1,8 +1,39 @@
 {
-  "generatedAt": "2026-12-03T03:45:00Z",
+  "generatedAt": "2026-12-04T05:10:13Z",
   "topic": "flutter",
-  "totalCount": 7,
+  "totalCount": 8,
   "repos": [
+    {
+      "id": "1482827494",
+      "name": "LocalSend-Connect",
+      "nameWithOwner": "brickpigeonport/LocalSend-Connect",
+      "description": "Enhanced community fork of LocalSend — cross-platform AirDrop-style file sharing over the local network, with folders-first transfers, send queues and a rebuilt portable Windows app.",
+      "url": "https://github.com/brickpigeonport/LocalSend-Connect",
+      "stargazerCount": 211,
+      "forkCount": 155,
+      "languageName": null,
+      "languageColor": null,
+      "ownerLogin": "brickpigeonport",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/338475992?v=4",
+      "ownerType": "User",
+      "createdAt": "2026-12-04T00:15:54Z",
+      "updatedAt": "2026-12-04T01:35:39Z",
+      "licenseName": null,
+      "topics": [
+        "airdrop-alternative",
+        "cross-platform",
+        "file-sharing",
+        "flutter",
+        "fork",
+        "lan",
+        "localsend",
+        "offline",
+        "privacy",
+        "windows"
+      ],
+      "openIssuesCount": 0,
+      "closedIssuesCount": 0
+    },
     {
       "id": "1477296099",
       "name": "rcodex",
@@ -10,7 +41,7 @@
       "description": "Self-hosted AI coding console — continue the same AI coding task across phone, desktop, and browser.",
       "url": "https://github.com/liu-x-x-lab/rcodex",
       "stargazerCount": 20,
-      "forkCount": 6,
+      "forkCount": 7,
       "languageName": "TypeScript",
       "languageColor": null,
       "ownerLogin": "liu-x-x-lab",
@@ -31,6 +62,35 @@
         "self-hosted"
       ],
       "openIssuesCount": 0,
+      "closedIssuesCount": 0
+    },
+    {
+      "id": "1481761575",
+      "name": "CupO-X",
+      "nameWithOwner": "kbykb/CupO-X",
+      "description": "为 macOS · Windows · iOS · Android · Android TV 打造的全平台极简影院端 · Cross-platform minimalist cinema client",
+      "url": "https://github.com/kbykb/CupO-X",
+      "stargazerCount": 15,
+      "forkCount": 6,
+      "languageName": "Dart",
+      "languageColor": null,
+      "ownerLogin": "kbykb",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/107339994?v=4",
+      "ownerType": "User",
+      "createdAt": "2026-12-03T06:52:48Z",
+      "updatedAt": "2026-12-04T04:06:33Z",
+      "licenseName": "MIT",
+      "topics": [
+        "android-tv",
+        "cinema",
+        "flutter",
+        "ios",
+        "macos",
+        "media-kit",
+        "mpv",
+        "windows"
+      ],
+      "openIssuesCount": 1,
       "closedIssuesCount": 0
     },
     {
@@ -102,25 +162,29 @@
       "closedIssuesCount": 0
     },
     {
-      "id": "1474450086",
-      "name": "markdown_kit",
-      "nameWithOwner": "K9i-0/markdown_kit",
-      "description": "Markdown for AI chat in Flutter. Holds half-written syntax while a reply streams, and keeps text selection across blocks while the list scrolls.",
-      "url": "https://github.com/K9i-0/markdown_kit",
-      "stargazerCount": 10,
-      "forkCount": 0,
-      "languageName": "Dart",
+      "id": "1479028032",
+      "name": "RearCharge",
+      "nameWithOwner": "NiToot/RearCharge",
+      "description": "小米 17 Pro 背屏充电仪表盘：Shizuku 免 Root、实时功率、RGB 配色与温度提醒。",
+      "url": "https://github.com/NiToot/RearCharge",
+      "stargazerCount": 9,
+      "forkCount": 2,
+      "languageName": "Java",
       "languageColor": null,
-      "ownerLogin": "K9i-0",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/90010509?v=4",
+      "ownerLogin": "NiToot",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/110875299?v=4",
       "ownerType": "User",
-      "createdAt": "2026-11-27T13:10:00Z",
-      "updatedAt": "2026-11-30T02:28:43Z",
-      "licenseName": "MIT",
+      "createdAt": "2026-12-01T08:33:36Z",
+      "updatedAt": "2026-12-03T18:16:22Z",
+      "licenseName": "GPL-3.0",
       "topics": [
-        "dart",
+        "android",
+        "battery",
+        "charging",
         "flutter",
-        "markdown"
+        "rear-screen",
+        "shizuku",
+        "xiaomi"
       ],
       "openIssuesCount": 0,
       "closedIssuesCount": 0
@@ -191,34 +255,6 @@
         "testing"
       ],
       "openIssuesCount": 1,
-      "closedIssuesCount": 0
-    },
-    {
-      "id": "1479028032",
-      "name": "RearCharge",
-      "nameWithOwner": "NiToot/RearCharge",
-      "description": "小米 17 Pro 背屏充电仪表盘：Shizuku 免 Root、实时功率、RGB 配色与温度提醒。",
-      "url": "https://github.com/NiToot/RearCharge",
-      "stargazerCount": 6,
-      "forkCount": 1,
-      "languageName": "Java",
-      "languageColor": null,
-      "ownerLogin": "NiToot",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/110875299?v=4",
-      "ownerType": "User",
-      "createdAt": "2026-12-01T08:33:36Z",
-      "updatedAt": "2026-12-02T18:30:54Z",
-      "licenseName": "GPL-3.0",
-      "topics": [
-        "android",
-        "battery",
-        "charging",
-        "flutter",
-        "rear-screen",
-        "shizuku",
-        "xiaomi"
-      ],
-      "openIssuesCount": 0,
       "closedIssuesCount": 0
     }
   ]

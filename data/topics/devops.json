@@ -1,8 +1,35 @@
 {
-  "generatedAt": "2026-12-03T03:45:00Z",
+  "generatedAt": "2026-12-04T05:10:13Z",
   "topic": "devops",
-  "totalCount": 5,
+  "totalCount": 6,
   "repos": [
+    {
+      "id": "1479079290",
+      "name": "josjis",
+      "nameWithOwner": "mroyyan/josjis",
+      "description": "Blazingly light, security-first server panel that installs empty. One Go binary, 2FA, tamper-evident audit log, runs on a 256 MB VPS.",
+      "url": "https://github.com/mroyyan/josjis",
+      "stargazerCount": 37,
+      "forkCount": 4,
+      "languageName": "Go",
+      "languageColor": null,
+      "ownerLogin": "mroyyan",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/22737421?v=4",
+      "ownerType": "User",
+      "createdAt": "2026-12-01T09:21:31Z",
+      "updatedAt": "2026-12-03T12:32:43Z",
+      "licenseName": "AGPL-3.0",
+      "topics": [
+        "devops",
+        "hosting-panel",
+        "security",
+        "self-hosted",
+        "server-panel",
+        "sysadmin"
+      ],
+      "openIssuesCount": 0,
+      "closedIssuesCount": 0
+    },
     {
       "id": "1477241619",
       "name": "lensAI",
@@ -33,40 +60,13 @@
       "closedIssuesCount": 0
     },
     {
-      "id": "1479079290",
-      "name": "josjis",
-      "nameWithOwner": "mroyyan/josjis",
-      "description": "Blazingly light, security-first server panel that installs empty. One Go binary, 2FA, tamper-evident audit log, runs on a 256 MB VPS.",
-      "url": "https://github.com/mroyyan/josjis",
-      "stargazerCount": 17,
-      "forkCount": 2,
-      "languageName": "Go",
-      "languageColor": null,
-      "ownerLogin": "mroyyan",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/22737421?v=4",
-      "ownerType": "User",
-      "createdAt": "2026-12-01T09:21:31Z",
-      "updatedAt": "2026-12-03T03:35:53Z",
-      "licenseName": "AGPL-3.0",
-      "topics": [
-        "devops",
-        "hosting-panel",
-        "security",
-        "self-hosted",
-        "server-panel",
-        "sysadmin"
-      ],
-      "openIssuesCount": 0,
-      "closedIssuesCount": 0
-    },
-    {
       "id": "1479160838",
       "name": "agent-skills",
       "nameWithOwner": "beginwithu/agent-skills",
       "description": "Agent Skills Collection for Claude Code, Cursor, Codex, Gemini CLI, and Antigravity.",
       "url": "https://github.com/beginwithu/agent-skills",
       "stargazerCount": 11,
-      "forkCount": 2,
+      "forkCount": 3,
       "languageName": "Python",
       "languageColor": null,
       "ownerLogin": "beginwithu",
@@ -96,6 +96,36 @@
         "software-engineering",
         "sre",
         "video-generation"
+      ],
+      "openIssuesCount": 1,
+      "closedIssuesCount": 0
+    },
+    {
+      "id": "1480651351",
+      "name": "PrepStack",
+      "nameWithOwner": "jeetsavsani1173/PrepStack",
+      "description": "A developer's personal knowledge and interview revision library.",
+      "url": "https://github.com/jeetsavsani1173/PrepStack",
+      "stargazerCount": 7,
+      "forkCount": 0,
+      "languageName": "JavaScript",
+      "languageColor": null,
+      "ownerLogin": "jeetsavsani1173",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/87079541?v=4",
+      "ownerType": "User",
+      "createdAt": "2026-12-02T11:40:45Z",
+      "updatedAt": "2026-12-04T03:13:16Z",
+      "licenseName": null,
+      "topics": [
+        "backend-development",
+        "cloud-computing",
+        "database",
+        "devops",
+        "front-end-development",
+        "interview-knowledgebase",
+        "interview-preparation",
+        "interview-questions",
+        "software-engineering"
       ],
       "openIssuesCount": 0,
       "closedIssuesCount": 0
@@ -158,7 +188,7 @@
         "self-hosted-runners",
         "sysbox"
       ],
-      "openIssuesCount": 1,
+      "openIssuesCount": 2,
       "closedIssuesCount": 0
     }
   ]

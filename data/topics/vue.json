@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-03T03:45:00Z",
+  "generatedAt": "2026-12-04T05:10:13Z",
   "topic": "vue",
-  "totalCount": 4,
+  "totalCount": 2,
   "repos": [
     {
       "id": "1475500025",
@@ -9,7 +9,7 @@
       "nameWithOwner": "YeaBrave/PDF-Animator",
       "description": "Turn PDFs and images into animated explainer videos. Arrange pages, highlight key content, and add annotations and camera moves on a magnetic timeline. Export 1080p/4K video, including transparent backgrounds, for research, teaching, and storytelling.",
       "url": "https://github.com/YeaBrave/PDF-Animator",
-      "stargazerCount": 47,
+      "stargazerCount": 56,
       "forkCount": 0,
       "languageName": "C++",
       "languageColor": null,
@@ -17,7 +17,7 @@
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/231333013?v=4",
       "ownerType": "User",
       "createdAt": "2026-11-28T11:20:51Z",
-      "updatedAt": "2026-12-03T03:29:06Z",
+      "updatedAt": "2026-12-03T22:20:58Z",
       "licenseName": "MIT",
       "topics": [
         "animation",
@@ -30,39 +30,6 @@
         "windows"
       ],
       "openIssuesCount": 0,
-      "closedIssuesCount": 0
-    },
-    {
-      "id": "1474773088",
-      "name": "angular-anything",
-      "nameWithOwner": "erkamyaman/angular-anything",
-      "description": "Move your app or library to Angular with agents, and prove it still behaves the same.",
-      "url": "https://github.com/erkamyaman/angular-anything",
-      "stargazerCount": 24,
-      "forkCount": 9,
-      "languageName": "TypeScript",
-      "languageColor": null,
-      "ownerLogin": "erkamyaman",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/88717125?v=4",
-      "ownerType": "User",
-      "createdAt": "2026-11-27T18:21:56Z",
-      "updatedAt": "2026-12-02T10:23:56Z",
-      "licenseName": "MIT",
-      "topics": [
-        "ai-agents",
-        "angular",
-        "angular-migration",
-        "angularjs",
-        "claude-code",
-        "migration",
-        "playwright",
-        "react",
-        "testing",
-        "typescript",
-        "visual-testing",
-        "vue"
-      ],
-      "openIssuesCount": 15,
       "closedIssuesCount": 0
     },
     {
@@ -98,39 +65,7 @@
         "vue",
         "web-components"
       ],
-      "openIssuesCount": 2447,
-      "closedIssuesCount": 0
-    },
-    {
-      "id": "1474565265",
-      "name": "nuxt-llm-context",
-      "nameWithOwner": "V-CodeSmith/nuxt-llm-context",
-      "description": "A Nuxt module & CLI that analyzes your project structure and generates a compressed llms.txt to cut LLM context waste by ~60%.",
-      "url": "https://github.com/V-CodeSmith/nuxt-llm-context",
-      "stargazerCount": 6,
-      "forkCount": 0,
-      "languageName": "Python",
-      "languageColor": null,
-      "ownerLogin": "V-CodeSmith",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/122223080?v=4",
-      "ownerType": "User",
-      "createdAt": "2026-11-27T14:56:26Z",
-      "updatedAt": "2026-12-02T10:07:42Z",
-      "licenseName": null,
-      "topics": [
-        "ai",
-        "copilot",
-        "cursor",
-        "developer-tools",
-        "llm",
-        "llm-txt",
-        "nuxt",
-        "nuxt-module",
-        "python",
-        "typescript",
-        "vue"
-      ],
-      "openIssuesCount": 0,
+      "openIssuesCount": 2389,
       "closedIssuesCount": 0
     }
   ]

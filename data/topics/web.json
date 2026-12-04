@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-03T03:45:00Z",
+  "generatedAt": "2026-12-04T05:10:13Z",
   "topic": "web",
-  "totalCount": 2,
+  "totalCount": 3,
   "repos": [
     {
       "id": "1475216583",
@@ -9,7 +9,7 @@
       "nameWithOwner": "Aashish-po/clip-grid",
       "description": "Local-first AI clip generator that turns long videos and live streams into captioned 9:16 shorts with automated, policy-controlled publishing.",
       "url": "https://github.com/Aashish-po/clip-grid",
-      "stargazerCount": 57,
+      "stargazerCount": 58,
       "forkCount": 1,
       "languageName": "Python",
       "languageColor": null,
@@ -17,7 +17,7 @@
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/161148464?v=4",
       "ownerType": "User",
       "createdAt": "2026-11-28T05:04:16Z",
-      "updatedAt": "2026-12-02T23:21:37Z",
+      "updatedAt": "2026-12-04T01:16:42Z",
       "licenseName": "MIT",
       "topics": [
         "ffmpeg",
@@ -69,6 +69,42 @@
         "realtime",
         "relay",
         "web"
+      ],
+      "openIssuesCount": 0,
+      "closedIssuesCount": 0
+    },
+    {
+      "id": "1480250299",
+      "name": "hfs-mini",
+      "nameWithOwner": "ok365/hfs-mini",
+      "description": "HFS Mini: HTTP file server for sharing files, LAN transfer, and local web development.",
+      "url": "https://github.com/ok365/hfs-mini",
+      "stargazerCount": 9,
+      "forkCount": 2,
+      "languageName": "Go",
+      "languageColor": null,
+      "ownerLogin": "ok365",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/46471183?v=4",
+      "ownerType": "User",
+      "createdAt": "2026-12-02T05:00:38Z",
+      "updatedAt": "2026-12-04T02:26:33Z",
+      "licenseName": "NOASSERTION",
+      "topics": [
+        "file-server",
+        "file-share",
+        "file-sharing",
+        "go",
+        "golang",
+        "hfs",
+        "http-server",
+        "mac",
+        "nginx-alternative",
+        "python-http-server-alternative",
+        "server",
+        "static-web-server",
+        "web",
+        "web-server",
+        "windows"
       ],
       "openIssuesCount": 0,
       "closedIssuesCount": 0
