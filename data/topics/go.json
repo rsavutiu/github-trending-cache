@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-04T05:10:13Z",
+  "generatedAt": "2026-12-05T13:16:54Z",
   "topic": "go",
-  "totalCount": 16,
+  "totalCount": 15,
   "repos": [
     {
       "id": "1476897088",
@@ -9,7 +9,7 @@
       "nameWithOwner": "minhdevtry/agy-byom",
       "description": "BYOM / BYOK for Google Antigravity — add custom OpenAI-compatible & Anthropic models (OpenRouter, DeepSeek, Ollama, vLLM) to the model picker and Executor slot, side-by-side with native Gemini/Claude/GPT. Local gateway, zero OAuth interference. Linux/macOS/Windows.",
       "url": "https://github.com/minhdevtry/agy-byom",
-      "stargazerCount": 123,
+      "stargazerCount": 133,
       "forkCount": 30,
       "languageName": "Go",
       "languageColor": null,
@@ -17,7 +17,7 @@
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/296043886?v=4",
       "ownerType": "User",
       "createdAt": "2026-11-29T17:45:21Z",
-      "updatedAt": "2026-12-04T01:43:47Z",
+      "updatedAt": "2026-12-05T07:30:10Z",
       "licenseName": "NOASSERTION",
       "topics": [
         "ai-coding",
@@ -42,34 +42,6 @@
         "vllm"
       ],
       "openIssuesCount": 1,
-      "closedIssuesCount": 0
-    },
-    {
-      "id": "1475961665",
-      "name": "limn",
-      "nameWithOwner": "ekesti/limn",
-      "description": "A fast, zero-dependency, synchronous lexical syntax highlighter. Unified, compact and self-contained.",
-      "url": "https://github.com/ekesti/limn",
-      "stargazerCount": 91,
-      "forkCount": 3,
-      "languageName": "TypeScript",
-      "languageColor": null,
-      "ownerLogin": "ekesti",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/345220775?v=4",
-      "ownerType": "Organization",
-      "createdAt": "2026-11-28T20:09:50Z",
-      "updatedAt": "2026-12-02T17:08:56Z",
-      "licenseName": "MIT",
-      "topics": [
-        "c",
-        "go",
-        "language-detection",
-        "rust",
-        "syntax-highlighting",
-        "typescript",
-        "zig"
-      ],
-      "openIssuesCount": 2,
       "closedIssuesCount": 0
     },
     {
@@ -103,7 +75,7 @@
       "nameWithOwner": "svetlovtech/capsa",
       "description": "Encrypted memory and knowledge base for AI agents: OKF markdown bundles in PostgreSQL with pgvector, served over MCP.",
       "url": "https://github.com/svetlovtech/capsa",
-      "stargazerCount": 44,
+      "stargazerCount": 46,
       "forkCount": 1,
       "languageName": "Go",
       "languageColor": null,
@@ -111,7 +83,7 @@
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/29222728?v=4",
       "ownerType": "User",
       "createdAt": "2026-12-02T21:16:18Z",
-      "updatedAt": "2026-12-03T16:22:18Z",
+      "updatedAt": "2026-12-05T07:41:25Z",
       "licenseName": "Apache-2.0",
       "topics": [
         "agent-memory",
@@ -134,7 +106,7 @@
         "rag",
         "self-hosted"
       ],
-      "openIssuesCount": 1,
+      "openIssuesCount": 56,
       "closedIssuesCount": 0
     },
     {
@@ -143,7 +115,7 @@
       "nameWithOwner": "AlfonsoCampodonico/laravel-port-skills",
       "description": "Skills for porting apps between Laravel PHP, Laravel for Go and Laravel for Rust",
       "url": "https://github.com/AlfonsoCampodonico/laravel-port-skills",
-      "stargazerCount": 31,
+      "stargazerCount": 34,
       "forkCount": 0,
       "languageName": "Python",
       "languageColor": null,
@@ -151,7 +123,7 @@
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/38387367?v=4",
       "ownerType": "User",
       "createdAt": "2026-12-02T01:02:58Z",
-      "updatedAt": "2026-12-04T02:13:57Z",
+      "updatedAt": "2026-12-04T23:59:45Z",
       "licenseName": "MIT",
       "topics": [
         "go"
@@ -184,30 +156,42 @@
       "closedIssuesCount": 0
     },
     {
-      "id": "1475381041",
-      "name": "edition",
-      "nameWithOwner": "obra/edition",
-      "description": "A fast, self-hosted RSS/Atom feed reader with AI story clustering, neutral briefings, and prompt-driven topic streams.",
-      "url": "https://github.com/obra/edition",
-      "stargazerCount": 13,
-      "forkCount": 4,
+      "id": "1484027520",
+      "name": "cluede",
+      "nameWithOwner": "dwisiswant0/cluede",
+      "description": "lossless, searchable memory for Claude Code",
+      "url": "https://github.com/dwisiswant0/cluede",
+      "stargazerCount": 24,
+      "forkCount": 0,
       "languageName": "Go",
       "languageColor": null,
-      "ownerLogin": "obra",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/45416?v=4",
+      "ownerLogin": "dwisiswant0",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/25837540?v=4",
       "ownerType": "User",
-      "createdAt": "2026-11-28T08:48:24Z",
-      "updatedAt": "2026-12-01T16:01:34Z",
-      "licenseName": "MIT",
+      "createdAt": "2026-12-04T21:25:27Z",
+      "updatedAt": "2026-12-05T13:07:56Z",
+      "licenseName": "Apache-2.0",
       "topics": [
-        "feed-reader",
+        "agent-memory",
+        "ai-memory",
+        "bm25",
+        "claude-code",
+        "claude-code-plugin",
+        "coding-agents",
+        "context-engineering",
+        "fts5",
+        "full-text-search",
         "go",
-        "llm",
-        "pgvector",
-        "rss",
-        "self-hosted"
+        "golang",
+        "golang-cli",
+        "long-term-memory",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "redactio",
+        "sqlite"
       ],
-      "openIssuesCount": 5,
+      "openIssuesCount": 0,
       "closedIssuesCount": 0
     },
     {
@@ -216,7 +200,7 @@
       "nameWithOwner": "ok365/hfs-mini",
       "description": "HFS Mini: HTTP file server for sharing files, LAN transfer, and local web development.",
       "url": "https://github.com/ok365/hfs-mini",
-      "stargazerCount": 9,
+      "stargazerCount": 13,
       "forkCount": 2,
       "languageName": "Go",
       "languageColor": null,
@@ -224,7 +208,7 @@
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/46471183?v=4",
       "ownerType": "User",
       "createdAt": "2026-12-02T05:00:38Z",
-      "updatedAt": "2026-12-04T02:26:33Z",
+      "updatedAt": "2026-12-04T08:54:03Z",
       "licenseName": "NOASSERTION",
       "topics": [
         "file-server",
@@ -244,6 +228,31 @@
         "windows"
       ],
       "openIssuesCount": 0,
+      "closedIssuesCount": 0
+    },
+    {
+      "id": "1480239787",
+      "name": "pdf-workbench",
+      "nameWithOwner": "hanxi/pdf-workbench",
+      "description": "PDF工作台 · 自托管、支持离线客户端的 Go PDF 工具集",
+      "url": "https://github.com/hanxi/pdf-workbench",
+      "stargazerCount": 11,
+      "forkCount": 3,
+      "languageName": "Go",
+      "languageColor": null,
+      "ownerLogin": "hanxi",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/1185757?v=4",
+      "ownerType": "User",
+      "createdAt": "2026-12-02T04:47:51Z",
+      "updatedAt": "2026-12-05T12:37:56Z",
+      "licenseName": "MIT",
+      "topics": [
+        "go",
+        "nsgo",
+        "pdf",
+        "pdf-tools"
+      ],
+      "openIssuesCount": 1,
       "closedIssuesCount": 0
     },
     {
@@ -274,37 +283,12 @@
       "closedIssuesCount": 0
     },
     {
-      "id": "1480239787",
-      "name": "pdf-workbench",
-      "nameWithOwner": "hanxi/pdf-workbench",
-      "description": "PDF工作台 · 自托管、支持离线客户端的 Go PDF 工具集",
-      "url": "https://github.com/hanxi/pdf-workbench",
-      "stargazerCount": 9,
-      "forkCount": 2,
-      "languageName": "Go",
-      "languageColor": null,
-      "ownerLogin": "hanxi",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/1185757?v=4",
-      "ownerType": "User",
-      "createdAt": "2026-12-02T04:47:51Z",
-      "updatedAt": "2026-12-04T04:37:29Z",
-      "licenseName": "MIT",
-      "topics": [
-        "go",
-        "nsgo",
-        "pdf",
-        "pdf-tools"
-      ],
-      "openIssuesCount": 1,
-      "closedIssuesCount": 0
-    },
-    {
       "id": "1477148140",
       "name": "drawchi",
       "nameWithOwner": "yuseferi/drawchi",
       "description": "Every diagram, versioned. A free, local-first Excalidraw workspace that saves each drawing to your browser, GitHub repo, or Google Drive, with version history, conflict-safe sync and offline mode. No account, no server.",
       "url": "https://github.com/yuseferi/drawchi",
-      "stargazerCount": 8,
+      "stargazerCount": 9,
       "forkCount": 2,
       "languageName": "Go",
       "languageColor": null,
@@ -312,7 +296,7 @@
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/1736832?v=4",
       "ownerType": "User",
       "createdAt": "2026-11-29T23:15:43Z",
-      "updatedAt": "2026-12-02T11:09:45Z",
+      "updatedAt": "2026-12-04T21:36:41Z",
       "licenseName": "MIT",
       "topics": [
         "diagramming",
@@ -330,6 +314,56 @@
         "whiteboard"
       ],
       "openIssuesCount": 1,
+      "closedIssuesCount": 0
+    },
+    {
+      "id": "1479727731",
+      "name": "crossloom",
+      "nameWithOwner": "crossloom/crossloom",
+      "description": "modular tunneling protocol",
+      "url": "https://github.com/crossloom/crossloom",
+      "stargazerCount": 9,
+      "forkCount": 0,
+      "languageName": "Go",
+      "languageColor": null,
+      "ownerLogin": "crossloom",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/363670281?v=4",
+      "ownerType": "Organization",
+      "createdAt": "2026-12-01T18:35:36Z",
+      "updatedAt": "2026-12-05T11:30:32Z",
+      "licenseName": "Unlicense",
+      "topics": [
+        "go",
+        "modular",
+        "proxy"
+      ],
+      "openIssuesCount": 0,
+      "closedIssuesCount": 0
+    },
+    {
+      "id": "1478920703",
+      "name": "ormy",
+      "nameWithOwner": "ormy-go/ormy",
+      "description": "The maintained Go ORM, a gorm-compatible successor",
+      "url": "https://github.com/ormy-go/ormy",
+      "stargazerCount": 8,
+      "forkCount": 3,
+      "languageName": "Go",
+      "languageColor": null,
+      "ownerLogin": "ormy-go",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/363409229?v=4",
+      "ownerType": "Organization",
+      "createdAt": "2026-12-01T06:47:08Z",
+      "updatedAt": "2026-12-04T14:02:53Z",
+      "licenseName": "MIT",
+      "topics": [
+        "go",
+        "golang",
+        "orm",
+        "orm-library",
+        "postgresql"
+      ],
+      "openIssuesCount": 6,
       "closedIssuesCount": 0
     },
     {
@@ -396,30 +430,6 @@
       "closedIssuesCount": 0
     },
     {
-      "id": "1479727731",
-      "name": "crossloom",
-      "nameWithOwner": "crossloom/crossloom",
-      "description": "modular tunneling protocol",
-      "url": "https://github.com/crossloom/crossloom",
-      "stargazerCount": 7,
-      "forkCount": 0,
-      "languageName": "Go",
-      "languageColor": null,
-      "ownerLogin": "crossloom",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/363670281?v=4",
-      "ownerType": "Organization",
-      "createdAt": "2026-12-01T18:35:36Z",
-      "updatedAt": "2026-12-03T20:16:35Z",
-      "licenseName": "Unlicense",
-      "topics": [
-        "go",
-        "modular",
-        "proxy"
-      ],
-      "openIssuesCount": 0,
-      "closedIssuesCount": 0
-    },
-    {
       "id": "1479506659",
       "name": "runbox",
       "nameWithOwner": "bigbadbyte/runbox",
@@ -448,33 +458,7 @@
         "self-hosted-runners",
         "sysbox"
       ],
-      "openIssuesCount": 2,
-      "closedIssuesCount": 0
-    },
-    {
-      "id": "1478920703",
-      "name": "ormy",
-      "nameWithOwner": "ormy-go/ormy",
-      "description": "The maintained Go ORM, a gorm-compatible successor",
-      "url": "https://github.com/ormy-go/ormy",
-      "stargazerCount": 6,
-      "forkCount": 3,
-      "languageName": "Go",
-      "languageColor": null,
-      "ownerLogin": "ormy-go",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/363409229?v=4",
-      "ownerType": "Organization",
-      "createdAt": "2026-12-01T06:47:08Z",
-      "updatedAt": "2026-12-03T23:42:06Z",
-      "licenseName": "MIT",
-      "topics": [
-        "go",
-        "golang",
-        "orm",
-        "orm-library",
-        "postgresql"
-      ],
-      "openIssuesCount": 7,
+      "openIssuesCount": 1,
       "closedIssuesCount": 0
     }
   ]
