@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T13:16:54Z",
+  "generatedAt": "2026-12-06T13:23:54Z",
   "topic": "vue",
   "totalCount": 2,
   "repos": [
@@ -65,7 +65,7 @@
         "vue",
         "web-components"
       ],
-      "openIssuesCount": 2351,
+      "openIssuesCount": 2334,
       "closedIssuesCount": 0
     }
   ]

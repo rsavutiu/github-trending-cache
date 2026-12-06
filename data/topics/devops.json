@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-05T13:16:54Z",
+  "generatedAt": "2026-12-06T13:23:54Z",
   "topic": "devops",
-  "totalCount": 8,
+  "totalCount": 9,
   "repos": [
     {
       "id": "1479079290",
@@ -9,15 +9,15 @@
       "nameWithOwner": "mroyyan/josjis",
       "description": "Blazingly light, security-first server panel that installs empty. One Go binary, 2FA, tamper-evident audit log, runs on a 256 MB VPS.",
       "url": "https://github.com/mroyyan/josjis",
-      "stargazerCount": 66,
-      "forkCount": 7,
+      "stargazerCount": 72,
+      "forkCount": 10,
       "languageName": "Go",
       "languageColor": null,
       "ownerLogin": "mroyyan",
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/22737421?v=4",
       "ownerType": "User",
       "createdAt": "2026-12-01T09:21:31Z",
-      "updatedAt": "2026-12-05T08:01:46Z",
+      "updatedAt": "2026-12-06T12:23:11Z",
       "licenseName": "AGPL-3.0",
       "topics": [
         "devops",
@@ -36,15 +36,15 @@
       "nameWithOwner": "taiwoyewole/ARCOS-Platform",
       "description": "ARCOS: Autonomous Cloud Resilience and Carbon Optimization — closed-loop predictive failure scoring, governed remediation, deployment governance, traffic optimization, and carbon-aware scheduling",
       "url": "https://github.com/taiwoyewole/ARCOS-Platform",
-      "stargazerCount": 38,
-      "forkCount": 94,
+      "stargazerCount": 37,
+      "forkCount": 95,
       "languageName": "Python",
       "languageColor": null,
       "ownerLogin": "taiwoyewole",
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/56822133?v=4",
       "ownerType": "User",
       "createdAt": "2026-11-30T21:08:53Z",
-      "updatedAt": "2026-12-05T09:42:55Z",
+      "updatedAt": "2026-12-06T13:08:16Z",
       "licenseName": "MIT",
       "topics": [
         "aiops",
@@ -56,7 +56,7 @@
         "observability",
         "sre"
       ],
-      "openIssuesCount": 2,
+      "openIssuesCount": 0,
       "closedIssuesCount": 0
     },
     {
@@ -85,7 +85,7 @@
         "rust",
         "sre"
       ],
-      "openIssuesCount": 1,
+      "openIssuesCount": 0,
       "closedIssuesCount": 0
     },
     {
@@ -135,7 +135,7 @@
       "nameWithOwner": "oreondev/terraform-production-checklist",
       "description": "A 36-line production checklist for Terraform, and tfchecklist, a CLI and GitHub Action that checks a repository against it",
       "url": "https://github.com/oreondev/terraform-production-checklist",
-      "stargazerCount": 11,
+      "stargazerCount": 12,
       "forkCount": 0,
       "languageName": "Go",
       "languageColor": null,
@@ -143,7 +143,7 @@
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/104616576?v=4",
       "ownerType": "Organization",
       "createdAt": "2026-12-03T17:47:03Z",
-      "updatedAt": "2026-12-04T17:20:17Z",
+      "updatedAt": "2026-12-05T17:11:17Z",
       "licenseName": "MIT",
       "topics": [
         "checklist",
@@ -155,6 +155,32 @@
         "terraform"
       ],
       "openIssuesCount": 2,
+      "closedIssuesCount": 0
+    },
+    {
+      "id": "1477653669",
+      "name": "orca-bot-factory",
+      "nameWithOwner": "ngoclinh93qt/orca-bot-factory",
+      "description": "A team of Orca bots that builds, reviews, tests and ships a real product from GitHub issues",
+      "url": "https://github.com/ngoclinh93qt/orca-bot-factory",
+      "stargazerCount": 8,
+      "forkCount": 1,
+      "languageName": "Shell",
+      "languageColor": null,
+      "ownerLogin": "ngoclinh93qt",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/55199882?v=4",
+      "ownerType": "User",
+      "createdAt": "2026-11-30T09:46:06Z",
+      "updatedAt": "2026-12-06T00:45:43Z",
+      "licenseName": "MIT",
+      "topics": [
+        "ai-agents",
+        "autonomous-agents",
+        "devops",
+        "orca",
+        "software-factory"
+      ],
+      "openIssuesCount": 0,
       "closedIssuesCount": 0
     },
     {

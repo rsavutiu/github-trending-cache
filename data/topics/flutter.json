@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-05T13:16:54Z",
+  "generatedAt": "2026-12-06T13:23:54Z",
   "topic": "flutter",
-  "totalCount": 10,
+  "totalCount": 9,
   "repos": [
     {
       "id": "1482827494",
@@ -17,7 +17,7 @@
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/338475992?v=4",
       "ownerType": "User",
       "createdAt": "2026-12-04T00:15:54Z",
-      "updatedAt": "2026-12-05T09:40:19Z",
+      "updatedAt": "2026-12-06T11:05:10Z",
       "licenseName": null,
       "topics": [
         "airdrop-alternative",
@@ -40,7 +40,7 @@
       "nameWithOwner": "kbykb/CupO-X",
       "description": "为 macOS · Windows · iOS · Android · Android TV 打造的全平台极简影院端 · Cross-platform minimalist cinema client",
       "url": "https://github.com/kbykb/CupO-X",
-      "stargazerCount": 28,
+      "stargazerCount": 32,
       "forkCount": 10,
       "languageName": "Dart",
       "languageColor": null,
@@ -48,7 +48,7 @@
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/107339994?v=4",
       "ownerType": "User",
       "createdAt": "2026-12-03T06:52:48Z",
-      "updatedAt": "2026-12-05T06:31:34Z",
+      "updatedAt": "2026-12-06T12:46:54Z",
       "licenseName": "MIT",
       "topics": [
         "android-tv",
@@ -69,7 +69,7 @@
       "nameWithOwner": "liu-x-x-lab/rcodex",
       "description": "Self-hosted AI coding console — continue the same AI coding task across phone, desktop, and browser.",
       "url": "https://github.com/liu-x-x-lab/rcodex",
-      "stargazerCount": 20,
+      "stargazerCount": 23,
       "forkCount": 7,
       "languageName": "TypeScript",
       "languageColor": null,
@@ -77,7 +77,7 @@
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/17822290?v=4",
       "ownerType": "User",
       "createdAt": "2026-11-30T03:01:34Z",
-      "updatedAt": "2026-12-01T09:48:13Z",
+      "updatedAt": "2026-12-06T01:39:13Z",
       "licenseName": "AGPL-3.0",
       "topics": [
         "acp",
@@ -90,38 +90,7 @@
         "mcp",
         "self-hosted"
       ],
-      "openIssuesCount": 2,
-      "closedIssuesCount": 0
-    },
-    {
-      "id": "1476340469",
-      "name": "nazar.app",
-      "nameWithOwner": "oxvishall/nazar.app",
-      "description": "Every rupee, noticed. A privacy-first expense tracker that logs UPI payments from bank SMS by itself, categorizes them, and only asks you to tap to confirm. Built with Flutter (Cupertino) for iOS and Android. Data stays on your phone.",
-      "url": "https://github.com/oxvishall/nazar.app",
-      "stargazerCount": 12,
-      "forkCount": 4,
-      "languageName": "Dart",
-      "languageColor": null,
-      "ownerLogin": "oxvishall",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/111877553?v=4",
-      "ownerType": "User",
-      "createdAt": "2026-11-29T06:47:20Z",
-      "updatedAt": "2026-12-02T16:01:30Z",
-      "licenseName": "MIT",
-      "topics": [
-        "android",
-        "cupertino",
-        "dart",
-        "expense-tracker",
-        "financial-analysis",
-        "flutter",
-        "ios",
-        "open-source",
-        "personal-finance",
-        "privacy"
-      ],
-      "openIssuesCount": 0,
+      "openIssuesCount": 3,
       "closedIssuesCount": 0
     },
     {
@@ -130,7 +99,7 @@
       "nameWithOwner": "NiToot/RearCharge",
       "description": "小米 17 Pro 背屏充电仪表盘：Shizuku 免 Root、实时功率、RGB 配色与温度提醒。",
       "url": "https://github.com/NiToot/RearCharge",
-      "stargazerCount": 12,
+      "stargazerCount": 15,
       "forkCount": 2,
       "languageName": "Java",
       "languageColor": null,
@@ -138,7 +107,7 @@
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/110875299?v=4",
       "ownerType": "User",
       "createdAt": "2026-12-01T08:33:36Z",
-      "updatedAt": "2026-12-05T02:35:31Z",
+      "updatedAt": "2026-12-06T06:47:38Z",
       "licenseName": "GPL-3.0",
       "topics": [
         "android",
@@ -194,6 +163,58 @@
       "closedIssuesCount": 0
     },
     {
+      "id": "1484830288",
+      "name": "octo",
+      "nameWithOwner": "mithun50/octo",
+      "description": "Octo: music and watch",
+      "url": "https://github.com/mithun50/octo",
+      "stargazerCount": 7,
+      "forkCount": 0,
+      "languageName": "Dart",
+      "languageColor": null,
+      "ownerLogin": "mithun50",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/99024517?v=4",
+      "ownerType": "User",
+      "createdAt": "2026-12-05T15:38:11Z",
+      "updatedAt": "2026-12-06T09:54:00Z",
+      "licenseName": "GPL-3.0",
+      "topics": [
+        "android",
+        "dart",
+        "flutter",
+        "music-player"
+      ],
+      "openIssuesCount": 0,
+      "closedIssuesCount": 0
+    },
+    {
+      "id": "1482436859",
+      "name": "trackup",
+      "nameWithOwner": "bbohra667/trackup",
+      "description": "A 100% local-first, open-source price tracker built with Flutter and Material 3 Expressive.",
+      "url": "https://github.com/bbohra667/trackup",
+      "stargazerCount": 7,
+      "forkCount": 0,
+      "languageName": "Dart",
+      "languageColor": null,
+      "ownerLogin": "bbohra667",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/186454018?v=4",
+      "ownerType": "User",
+      "createdAt": "2026-12-03T17:03:01Z",
+      "updatedAt": "2026-12-05T19:11:03Z",
+      "licenseName": "NOASSERTION",
+      "topics": [
+        "android",
+        "flutter",
+        "local-first",
+        "material-3",
+        "open-source",
+        "price-tracker"
+      ],
+      "openIssuesCount": 0,
+      "closedIssuesCount": 0
+    },
+    {
       "id": "1479102997",
       "name": "mutant",
       "nameWithOwner": "dmkasperski/mutant",
@@ -221,39 +242,6 @@
       "closedIssuesCount": 0
     },
     {
-      "id": "1476885566",
-      "name": "sand-app",
-      "nameWithOwner": "rohit0709/sand-app",
-      "description": "Open, on-device health engine for iPhone: reads a WHOOP strap over Bluetooth, computes sleep, HRV, Load and Reserve on the phone. Early beta.",
-      "url": "https://github.com/rohit0709/sand-app",
-      "stargazerCount": 6,
-      "forkCount": 2,
-      "languageName": "Dart",
-      "languageColor": null,
-      "ownerLogin": "rohit0709",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/59229512?v=4",
-      "ownerType": "User",
-      "createdAt": "2026-11-29T17:32:43Z",
-      "updatedAt": "2026-12-04T10:58:20Z",
-      "licenseName": "AGPL-3.0",
-      "topics": [
-        "bluetooth-low-energy",
-        "dart",
-        "flutter",
-        "health",
-        "hrv",
-        "ios",
-        "on-device",
-        "privacy",
-        "quantified-self",
-        "sleep-tracking",
-        "wearables",
-        "whoop"
-      ],
-      "openIssuesCount": 0,
-      "closedIssuesCount": 0
-    },
-    {
       "id": "1480139670",
       "name": "sonora",
       "nameWithOwner": "IlsonApps/sonora",
@@ -277,33 +265,6 @@
         "youtube-music"
       ],
       "openIssuesCount": 7,
-      "closedIssuesCount": 0
-    },
-    {
-      "id": "1482436859",
-      "name": "trackup",
-      "nameWithOwner": "bbohra667/trackup",
-      "description": "A 100% local-first, open-source price tracker built with Flutter and Material 3 Expressive.",
-      "url": "https://github.com/bbohra667/trackup",
-      "stargazerCount": 6,
-      "forkCount": 0,
-      "languageName": "Dart",
-      "languageColor": null,
-      "ownerLogin": "bbohra667",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/186454018?v=4",
-      "ownerType": "User",
-      "createdAt": "2026-12-03T17:03:01Z",
-      "updatedAt": "2026-12-04T21:11:35Z",
-      "licenseName": "NOASSERTION",
-      "topics": [
-        "android",
-        "flutter",
-        "local-first",
-        "material-3",
-        "open-source",
-        "price-tracker"
-      ],
-      "openIssuesCount": 0,
       "closedIssuesCount": 0
     }
   ]

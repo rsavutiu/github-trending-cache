@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T13:16:54Z",
+  "generatedAt": "2026-12-06T13:23:54Z",
   "topic": "kubernetes",
   "totalCount": 5,
   "repos": [
@@ -9,15 +9,15 @@
       "nameWithOwner": "taiwoyewole/ARCOS-Platform",
       "description": "ARCOS: Autonomous Cloud Resilience and Carbon Optimization — closed-loop predictive failure scoring, governed remediation, deployment governance, traffic optimization, and carbon-aware scheduling",
       "url": "https://github.com/taiwoyewole/ARCOS-Platform",
-      "stargazerCount": 38,
-      "forkCount": 94,
+      "stargazerCount": 37,
+      "forkCount": 95,
       "languageName": "Python",
       "languageColor": null,
       "ownerLogin": "taiwoyewole",
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/56822133?v=4",
       "ownerType": "User",
       "createdAt": "2026-11-30T21:08:53Z",
-      "updatedAt": "2026-12-05T09:42:55Z",
+      "updatedAt": "2026-12-06T13:08:16Z",
       "licenseName": "MIT",
       "topics": [
         "aiops",
@@ -29,7 +29,7 @@
         "observability",
         "sre"
       ],
-      "openIssuesCount": 2,
+      "openIssuesCount": 0,
       "closedIssuesCount": 0
     },
     {
@@ -58,7 +58,7 @@
         "rust",
         "sre"
       ],
-      "openIssuesCount": 1,
+      "openIssuesCount": 0,
       "closedIssuesCount": 0
     },
     {
@@ -67,7 +67,7 @@
       "nameWithOwner": "cvdoancyber/zt-trust-framework",
       "description": "Framework đánh giá độ tin cậy liên tục cho Linux theo Zero Trust: cảm biến eBPF (CO-RE) tính Trust Score thời gian thực cho tiến trình, người dùng, container và nút, tích hợp SIEM Wazuh",
       "url": "https://github.com/cvdoancyber/zt-trust-framework",
-      "stargazerCount": 13,
+      "stargazerCount": 15,
       "forkCount": 0,
       "languageName": "Python",
       "languageColor": null,
@@ -75,7 +75,7 @@
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/339556548?v=4",
       "ownerType": "User",
       "createdAt": "2026-12-02T14:29:37Z",
-      "updatedAt": "2026-12-05T12:19:35Z",
+      "updatedAt": "2026-12-06T10:58:25Z",
       "licenseName": "NOASSERTION",
       "topics": [
         "cybersecurity",
@@ -142,7 +142,7 @@
       "nameWithOwner": "test-zeus-ai/burrowdb",
       "description": "PocketBase on PostgreSQL, scaled out. Same API, dashboard, SDKs and JS hooks, with many replicas, realtime across all of them, and one-command deploys to Docker, Kubernetes, AWS, GCP and Azure.",
       "url": "https://github.com/test-zeus-ai/burrowdb",
-      "stargazerCount": 7,
+      "stargazerCount": 8,
       "forkCount": 0,
       "languageName": "Go",
       "languageColor": null,
@@ -150,7 +150,7 @@
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/178647201?v=4",
       "ownerType": "Organization",
       "createdAt": "2026-12-04T18:12:28Z",
-      "updatedAt": "2026-12-05T12:25:48Z",
+      "updatedAt": "2026-12-05T20:17:57Z",
       "licenseName": "MIT",
       "topics": [
         "baas",
