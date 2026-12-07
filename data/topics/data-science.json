@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T13:23:54Z",
+  "generatedAt": "2026-12-07T15:10:26Z",
   "topic": "data-science",
   "totalCount": 2,
   "repos": [
@@ -9,7 +9,7 @@
       "nameWithOwner": "jwuthri-cloud/QuireAi",
       "description": "An AI-native notebook IDE for Jupyter. Claude, Codex or opencode read your live kernel state, edit and run cells, and try approaches in parallel. Plus a step debugger, variables explorer, Git with diffs, terminal, rich outputs, widgets, find and replace, and export. Local, plain .ipynb.",
       "url": "https://github.com/jwuthri-cloud/QuireAi",
-      "stargazerCount": 91,
+      "stargazerCount": 92,
       "forkCount": 0,
       "languageName": "Python",
       "languageColor": null,
@@ -17,7 +17,7 @@
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/341043007?v=4",
       "ownerType": "User",
       "createdAt": "2026-12-03T20:01:52Z",
-      "updatedAt": "2026-12-06T13:14:47Z",
+      "updatedAt": "2026-12-07T05:39:28Z",
       "licenseName": "MIT",
       "topics": [
         "ai",
@@ -40,7 +40,7 @@
       "nameWithOwner": "gokhandogan180385/story-vs-numbers",
       "description": "Open-source early-warning system for financial reporting risk. Screens any SEC-listed company from free EDGAR data; back-test flagged MiMedx 27 months before its restatement.",
       "url": "https://github.com/gokhandogan180385/story-vs-numbers",
-      "stargazerCount": 7,
+      "stargazerCount": 17,
       "forkCount": 0,
       "languageName": "Python",
       "languageColor": null,
@@ -48,7 +48,7 @@
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/335088140?v=4",
       "ownerType": "User",
       "createdAt": "2026-12-05T01:14:16Z",
-      "updatedAt": "2026-12-05T20:38:46Z",
+      "updatedAt": "2026-12-07T06:57:42Z",
       "licenseName": "MIT",
       "topics": [
         "anomaly-detection",
