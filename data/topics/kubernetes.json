@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T15:10:26Z",
+  "generatedAt": "2026-12-08T15:28:12Z",
   "topic": "kubernetes",
   "totalCount": 5,
   "repos": [
@@ -9,7 +9,7 @@
       "nameWithOwner": "cvdoancyber/zt-trust-framework",
       "description": "Framework đánh giá độ tin cậy liên tục cho Linux theo Zero Trust: cảm biến eBPF (CO-RE) tính Trust Score thời gian thực cho tiến trình, người dùng, container và nút, tích hợp SIEM Wazuh",
       "url": "https://github.com/cvdoancyber/zt-trust-framework",
-      "stargazerCount": 16,
+      "stargazerCount": 19,
       "forkCount": 0,
       "languageName": "Python",
       "languageColor": null,
@@ -17,7 +17,7 @@
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/339556548?v=4",
       "ownerType": "User",
       "createdAt": "2026-12-02T14:29:37Z",
-      "updatedAt": "2026-12-06T19:02:07Z",
+      "updatedAt": "2026-12-08T08:36:44Z",
       "licenseName": "NOASSERTION",
       "topics": [
         "cybersecurity",
@@ -35,47 +35,6 @@
         "zero-trust"
       ],
       "openIssuesCount": 0,
-      "closedIssuesCount": 0
-    },
-    {
-      "id": "1478895411",
-      "name": "testzeus-hearth",
-      "nameWithOwner": "test-zeus-ai/testzeus-hearth",
-      "description": "Open-source, self-hosted browser and device farm for Kubernetes: one Selenium Grid and Playwright endpoint plus Appium on iOS simulators and Android emulators, with live view and video of every session. A free BrowserStack and Sauce Labs alternative by TestZeus, built in to the Hercules QA agent.",
-      "url": "https://github.com/test-zeus-ai/testzeus-hearth",
-      "stargazerCount": 11,
-      "forkCount": 0,
-      "languageName": "Rust",
-      "languageColor": null,
-      "ownerLogin": "test-zeus-ai",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/178647201?v=4",
-      "ownerType": "Organization",
-      "createdAt": "2026-12-01T06:20:42Z",
-      "updatedAt": "2026-12-07T13:17:38Z",
-      "licenseName": "Apache-2.0",
-      "topics": [
-        "ai-agents",
-        "android-emulator",
-        "appium",
-        "browser-farm",
-        "browserstack-alternative",
-        "device-farm",
-        "end-to-end-testing",
-        "helm",
-        "hercules",
-        "ios-simulator",
-        "kubernetes",
-        "mcp",
-        "playwright",
-        "qa-automation",
-        "rust",
-        "selenium",
-        "selenium-grid",
-        "self-hosted",
-        "test-automation",
-        "testzeus"
-      ],
-      "openIssuesCount": 2,
       "closedIssuesCount": 0
     },
     {
@@ -111,6 +70,47 @@
         "realtime",
         "self-hosted",
         "supabase-alternative"
+      ],
+      "openIssuesCount": 0,
+      "closedIssuesCount": 0
+    },
+    {
+      "id": "1485863165",
+      "name": "sqan",
+      "nameWithOwner": "Nahuel990/sqan",
+      "description": "Post-quantum cryptographic discovery and assessment: find RSA, ECC and Diffie-Hellman in code, configs, keys and infrastructure-as-code. One binary, built for CI.",
+      "url": "https://github.com/Nahuel990/sqan",
+      "stargazerCount": 6,
+      "forkCount": 0,
+      "languageName": "Rust",
+      "languageColor": null,
+      "ownerLogin": "Nahuel990",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/7265617?v=4",
+      "ownerType": "User",
+      "createdAt": "2026-12-06T14:33:15Z",
+      "updatedAt": "2026-12-08T01:50:57Z",
+      "licenseName": "NOASSERTION",
+      "topics": [
+        "cbom",
+        "cli",
+        "crypto-inventory",
+        "cryptography",
+        "cyclonedx",
+        "devsecops",
+        "github-actions",
+        "infrastructure-as-code",
+        "kubernetes",
+        "post-quantum",
+        "pqc",
+        "quantum-safe",
+        "rust",
+        "sarif",
+        "sast",
+        "scanner",
+        "security",
+        "security-scanner",
+        "static-analysis",
+        "terraform"
       ],
       "openIssuesCount": 0,
       "closedIssuesCount": 0
@@ -172,7 +172,7 @@
         "postgresql",
         "self-hosted"
       ],
-      "openIssuesCount": 117,
+      "openIssuesCount": 108,
       "closedIssuesCount": 0
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T15:10:26Z",
+  "generatedAt": "2026-12-08T15:28:12Z",
   "topic": "vue",
   "totalCount": 1,
   "repos": [
@@ -9,7 +9,7 @@
       "nameWithOwner": "hypescripts-fivem/hype-ui",
       "description": "Standalone UI suite: notify, progress, dialogs, menus, radial, text UI and minigames",
       "url": "https://github.com/hypescripts-fivem/hype-ui",
-      "stargazerCount": 6,
+      "stargazerCount": 8,
       "forkCount": 1,
       "languageName": "Vue",
       "languageColor": null,
@@ -17,7 +17,7 @@
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/281231973?v=4",
       "ownerType": "Organization",
       "createdAt": "2026-12-04T07:15:48Z",
-      "updatedAt": "2026-12-06T18:48:17Z",
+      "updatedAt": "2026-12-08T02:21:22Z",
       "licenseName": "MIT",
       "topics": [
         "context-menu",

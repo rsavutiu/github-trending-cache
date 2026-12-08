@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-07T15:10:26Z",
+  "generatedAt": "2026-12-08T15:28:12Z",
   "topic": "flutter",
-  "totalCount": 6,
+  "totalCount": 4,
   "repos": [
     {
       "id": "1482827494",
@@ -9,15 +9,15 @@
       "nameWithOwner": "brickpigeonport/LocalSend-Connect",
       "description": "Enhanced community fork of LocalSend — cross-platform AirDrop-style file sharing over the local network, with folders-first transfers, send queues and a rebuilt portable Windows app.",
       "url": "https://github.com/brickpigeonport/LocalSend-Connect",
-      "stargazerCount": 206,
-      "forkCount": 152,
+      "stargazerCount": 205,
+      "forkCount": 151,
       "languageName": null,
       "languageColor": null,
       "ownerLogin": "brickpigeonport",
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/338475992?v=4",
       "ownerType": "User",
       "createdAt": "2026-12-04T00:15:54Z",
-      "updatedAt": "2026-12-07T13:42:33Z",
+      "updatedAt": "2026-12-07T16:10:37Z",
       "licenseName": null,
       "topics": [
         "airdrop-alternative",
@@ -40,7 +40,7 @@
       "nameWithOwner": "kbykb/CupO-X",
       "description": "为 macOS · Windows · iOS · Android · Android TV 打造的全平台极简影院端 · Cross-platform minimalist cinema client",
       "url": "https://github.com/kbykb/CupO-X",
-      "stargazerCount": 41,
+      "stargazerCount": 43,
       "forkCount": 10,
       "languageName": "Dart",
       "languageColor": null,
@@ -48,7 +48,7 @@
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/107339994?v=4",
       "ownerType": "User",
       "createdAt": "2026-12-03T06:52:48Z",
-      "updatedAt": "2026-12-07T08:37:23Z",
+      "updatedAt": "2026-12-08T13:27:33Z",
       "licenseName": "MIT",
       "topics": [
         "android-tv",
@@ -64,40 +64,12 @@
       "closedIssuesCount": 0
     },
     {
-      "id": "1479028032",
-      "name": "RearCharge",
-      "nameWithOwner": "NiToot/RearCharge",
-      "description": "小米 17 Pro 背屏充电仪表盘：Shizuku 免 Root、实时功率、RGB 配色与温度提醒。",
-      "url": "https://github.com/NiToot/RearCharge",
-      "stargazerCount": 15,
-      "forkCount": 2,
-      "languageName": "Java",
-      "languageColor": null,
-      "ownerLogin": "NiToot",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/110875299?v=4",
-      "ownerType": "User",
-      "createdAt": "2026-12-01T08:33:36Z",
-      "updatedAt": "2026-12-06T06:47:38Z",
-      "licenseName": "GPL-3.0",
-      "topics": [
-        "android",
-        "battery",
-        "charging",
-        "flutter",
-        "rear-screen",
-        "shizuku",
-        "xiaomi"
-      ],
-      "openIssuesCount": 0,
-      "closedIssuesCount": 0
-    },
-    {
       "id": "1482436859",
       "name": "trackup",
       "nameWithOwner": "bbohra667/trackup",
       "description": "A 100% local-first, open-source price tracker built with Flutter and Material 3 Expressive.",
       "url": "https://github.com/bbohra667/trackup",
-      "stargazerCount": 11,
+      "stargazerCount": 12,
       "forkCount": 0,
       "languageName": "Dart",
       "languageColor": null,
@@ -105,7 +77,7 @@
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/186454018?v=4",
       "ownerType": "User",
       "createdAt": "2026-12-03T17:03:01Z",
-      "updatedAt": "2026-12-07T10:17:22Z",
+      "updatedAt": "2026-12-08T04:02:01Z",
       "licenseName": "NOASSERTION",
       "topics": [
         "android",
@@ -141,33 +113,6 @@
         "music-player"
       ],
       "openIssuesCount": 0,
-      "closedIssuesCount": 0
-    },
-    {
-      "id": "1479102997",
-      "name": "mutant",
-      "nameWithOwner": "dmkasperski/mutant",
-      "description": "Mutation testing for Flutter and Dart: finds the changes your tests don't notice. CLI, GitHub Action and an Agent Skill.",
-      "url": "https://github.com/dmkasperski/mutant",
-      "stargazerCount": 6,
-      "forkCount": 0,
-      "languageName": "Dart",
-      "languageColor": null,
-      "ownerLogin": "dmkasperski",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/68539677?v=4",
-      "ownerType": "User",
-      "createdAt": "2026-12-01T09:43:27Z",
-      "updatedAt": "2026-12-01T14:08:24Z",
-      "licenseName": "NOASSERTION",
-      "topics": [
-        "dart",
-        "flutter",
-        "github-actions",
-        "golden-tests",
-        "mutation-testing",
-        "testing"
-      ],
-      "openIssuesCount": 1,
       "closedIssuesCount": 0
     }
   ]

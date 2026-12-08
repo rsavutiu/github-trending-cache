@@ -1,76 +1,8 @@
 {
-  "generatedAt": "2026-12-07T15:10:26Z",
+  "generatedAt": "2026-12-08T15:28:12Z",
   "topic": "devops",
-  "totalCount": 7,
+  "totalCount": 3,
   "repos": [
-    {
-      "id": "1479079290",
-      "name": "josjis",
-      "nameWithOwner": "mroyyan/josjis",
-      "description": "Blazingly light, security-first server panel that installs empty. One Go binary, 2FA, tamper-evident audit log, runs on a 256 MB VPS.",
-      "url": "https://github.com/mroyyan/josjis",
-      "stargazerCount": 84,
-      "forkCount": 12,
-      "languageName": "Go",
-      "languageColor": null,
-      "ownerLogin": "mroyyan",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/22737421?v=4",
-      "ownerType": "User",
-      "createdAt": "2026-12-01T09:21:31Z",
-      "updatedAt": "2026-12-07T12:10:02Z",
-      "licenseName": "AGPL-3.0",
-      "topics": [
-        "devops",
-        "hosting-panel",
-        "security",
-        "self-hosted",
-        "server-panel",
-        "sysadmin"
-      ],
-      "openIssuesCount": 0,
-      "closedIssuesCount": 0
-    },
-    {
-      "id": "1479160838",
-      "name": "agent-skills",
-      "nameWithOwner": "beginwithu/agent-skills",
-      "description": "Agent Skills Collection for Claude Code, Cursor, Codex, Gemini CLI, and Antigravity.",
-      "url": "https://github.com/beginwithu/agent-skills",
-      "stargazerCount": 13,
-      "forkCount": 3,
-      "languageName": "Python",
-      "languageColor": null,
-      "ownerLogin": "beginwithu",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/219140648?v=4",
-      "ownerType": "User",
-      "createdAt": "2026-12-01T10:35:20Z",
-      "updatedAt": "2026-12-05T11:10:30Z",
-      "licenseName": "MIT",
-      "topics": [
-        "agent",
-        "agent-skill",
-        "agent-skills",
-        "agents",
-        "ai-agents",
-        "antigravity",
-        "claude-code",
-        "claude-skills",
-        "codex",
-        "coding-agents",
-        "cursor",
-        "devops",
-        "gemini-cli",
-        "image-generation",
-        "linux",
-        "server-maintenance",
-        "skill-md",
-        "software-engineering",
-        "sre",
-        "video-generation"
-      ],
-      "openIssuesCount": 1,
-      "closedIssuesCount": 0
-    },
     {
       "id": "1482486088",
       "name": "terraform-production-checklist",
@@ -97,34 +29,6 @@
         "terraform"
       ],
       "openIssuesCount": 2,
-      "closedIssuesCount": 0
-    },
-    {
-      "id": "1479794639",
-      "name": "greenci",
-      "nameWithOwner": "EL4CTEO/greenci",
-      "description": "Run your GitHub Actions workflows on your machine, then re-run from the step that broke. For people and coding agents.",
-      "url": "https://github.com/EL4CTEO/greenci",
-      "stargazerCount": 9,
-      "forkCount": 0,
-      "languageName": "Rust",
-      "languageColor": null,
-      "ownerLogin": "EL4CTEO",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/215285446?v=4",
-      "ownerType": "User",
-      "createdAt": "2026-12-01T19:37:44Z",
-      "updatedAt": "2026-12-07T09:47:57Z",
-      "licenseName": "Apache-2.0",
-      "topics": [
-        "ci",
-        "cli",
-        "developer-tools",
-        "devops",
-        "github-actions",
-        "mcp",
-        "rust"
-      ],
-      "openIssuesCount": 0,
       "closedIssuesCount": 0
     },
     {
@@ -158,38 +62,6 @@
       "closedIssuesCount": 0
     },
     {
-      "id": "1479506659",
-      "name": "runbox",
-      "nameWithOwner": "bigbadbyte/runbox",
-      "description": "Single-use, sandboxed GitHub Actions runners on one host. A Go daemon, Docker and Sysbox. No Kubernetes. Apache-2.0.",
-      "url": "https://github.com/bigbadbyte/runbox",
-      "stargazerCount": 6,
-      "forkCount": 0,
-      "languageName": "Go",
-      "languageColor": null,
-      "ownerLogin": "bigbadbyte",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/183804191?v=4",
-      "ownerType": "Organization",
-      "createdAt": "2026-12-01T15:29:51Z",
-      "updatedAt": "2026-12-02T16:33:41Z",
-      "licenseName": "Apache-2.0",
-      "topics": [
-        "bare-metal",
-        "ci-cd",
-        "devops",
-        "docker",
-        "github-actions",
-        "go",
-        "golang",
-        "prometheus",
-        "sandbox",
-        "self-hosted-runners",
-        "sysbox"
-      ],
-      "openIssuesCount": 1,
-      "closedIssuesCount": 0
-    },
-    {
       "id": "1483734110",
       "name": "issue-to-merge",
       "nameWithOwner": "sosajseba/issue-to-merge",
@@ -212,7 +84,7 @@
         "devops",
         "git-hooks"
       ],
-      "openIssuesCount": 1,
+      "openIssuesCount": 5,
       "closedIssuesCount": 0
     }
   ]
