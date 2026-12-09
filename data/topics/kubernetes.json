@@ -1,42 +1,8 @@
 {
-  "generatedAt": "2026-12-08T15:28:12Z",
+  "generatedAt": "2026-12-09T17:53:51Z",
   "topic": "kubernetes",
-  "totalCount": 5,
+  "totalCount": 3,
   "repos": [
-    {
-      "id": "1480849817",
-      "name": "zt-trust-framework",
-      "nameWithOwner": "cvdoancyber/zt-trust-framework",
-      "description": "Framework đánh giá độ tin cậy liên tục cho Linux theo Zero Trust: cảm biến eBPF (CO-RE) tính Trust Score thời gian thực cho tiến trình, người dùng, container và nút, tích hợp SIEM Wazuh",
-      "url": "https://github.com/cvdoancyber/zt-trust-framework",
-      "stargazerCount": 19,
-      "forkCount": 0,
-      "languageName": "Python",
-      "languageColor": null,
-      "ownerLogin": "cvdoancyber",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/339556548?v=4",
-      "ownerType": "User",
-      "createdAt": "2026-12-02T14:29:37Z",
-      "updatedAt": "2026-12-08T08:36:44Z",
-      "licenseName": "NOASSERTION",
-      "topics": [
-        "cybersecurity",
-        "ebpf",
-        "intrusion-detection",
-        "kubernetes",
-        "linux",
-        "linux-security",
-        "mitre-attack",
-        "runtime-security",
-        "siem",
-        "threat-detection",
-        "trust-score",
-        "wazuh",
-        "zero-trust"
-      ],
-      "openIssuesCount": 0,
-      "closedIssuesCount": 0
-    },
     {
       "id": "1483853824",
       "name": "burrowdb",
@@ -144,35 +110,6 @@
         "software-factory"
       ],
       "openIssuesCount": 0,
-      "closedIssuesCount": 0
-    },
-    {
-      "id": "1480949212",
-      "name": "robotelos",
-      "nameWithOwner": "robotelos/robotelos",
-      "description": "Open source platform for agents that people talk to. Durable engine, self-hostable.",
-      "url": "https://github.com/robotelos/robotelos",
-      "stargazerCount": 6,
-      "forkCount": 1,
-      "languageName": "Go",
-      "languageColor": null,
-      "ownerLogin": "robotelos",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/363662323?v=4",
-      "ownerType": "Organization",
-      "createdAt": "2026-12-02T15:49:06Z",
-      "updatedAt": "2026-12-07T11:04:49Z",
-      "licenseName": "Apache-2.0",
-      "topics": [
-        "agents",
-        "ai-agents",
-        "durable-execution",
-        "golang",
-        "kubernetes",
-        "open-source",
-        "postgresql",
-        "self-hosted"
-      ],
-      "openIssuesCount": 108,
       "closedIssuesCount": 0
     }
   ]

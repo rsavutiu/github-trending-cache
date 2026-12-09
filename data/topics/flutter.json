@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-08T15:28:12Z",
+  "generatedAt": "2026-12-09T17:53:51Z",
   "topic": "flutter",
-  "totalCount": 4,
+  "totalCount": 6,
   "repos": [
     {
       "id": "1482827494",
@@ -40,7 +40,7 @@
       "nameWithOwner": "kbykb/CupO-X",
       "description": "为 macOS · Windows · iOS · Android · Android TV 打造的全平台极简影院端 · Cross-platform minimalist cinema client",
       "url": "https://github.com/kbykb/CupO-X",
-      "stargazerCount": 43,
+      "stargazerCount": 44,
       "forkCount": 10,
       "languageName": "Dart",
       "languageColor": null,
@@ -48,7 +48,7 @@
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/107339994?v=4",
       "ownerType": "User",
       "createdAt": "2026-12-03T06:52:48Z",
-      "updatedAt": "2026-12-08T13:27:33Z",
+      "updatedAt": "2026-12-09T15:17:28Z",
       "licenseName": "MIT",
       "topics": [
         "android-tv",
@@ -64,20 +64,52 @@
       "closedIssuesCount": 0
     },
     {
+      "id": "1483333837",
+      "name": "sakupos",
+      "nameWithOwner": "harismuda/sakupos",
+      "description": "Aplikasi kasir (POS) & CMS 100% offline-first untuk UMKM berbasis Flutter & SQLite. Mendukung Android, Windows Desktop, dual pricing, QRIS offline, void bill, dan custom branding.",
+      "url": "https://github.com/harismuda/sakupos",
+      "stargazerCount": 17,
+      "forkCount": 5,
+      "languageName": "Dart",
+      "languageColor": null,
+      "ownerLogin": "harismuda",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/109568127?v=4",
+      "ownerType": "User",
+      "createdAt": "2026-12-04T10:09:51Z",
+      "updatedAt": "2026-12-09T01:56:07Z",
+      "licenseName": "MIT",
+      "topics": [
+        "android",
+        "drift",
+        "flutter",
+        "kasir",
+        "offline-first",
+        "open-source",
+        "point-of-sale",
+        "pos",
+        "sqlite",
+        "umkm",
+        "windows-desktop"
+      ],
+      "openIssuesCount": 2,
+      "closedIssuesCount": 0
+    },
+    {
       "id": "1482436859",
       "name": "trackup",
       "nameWithOwner": "bbohra667/trackup",
       "description": "A 100% local-first, open-source price tracker built with Flutter and Material 3 Expressive.",
       "url": "https://github.com/bbohra667/trackup",
-      "stargazerCount": 12,
-      "forkCount": 0,
+      "stargazerCount": 15,
+      "forkCount": 1,
       "languageName": "Dart",
       "languageColor": null,
       "ownerLogin": "bbohra667",
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/186454018?v=4",
       "ownerType": "User",
       "createdAt": "2026-12-03T17:03:01Z",
-      "updatedAt": "2026-12-08T04:02:01Z",
+      "updatedAt": "2026-12-09T06:30:02Z",
       "licenseName": "NOASSERTION",
       "topics": [
         "android",
@@ -96,7 +128,7 @@
       "nameWithOwner": "mithun50/octo",
       "description": "Octo: music and watch",
       "url": "https://github.com/mithun50/octo",
-      "stargazerCount": 7,
+      "stargazerCount": 8,
       "forkCount": 0,
       "languageName": "Dart",
       "languageColor": null,
@@ -104,7 +136,7 @@
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/99024517?v=4",
       "ownerType": "User",
       "createdAt": "2026-12-05T15:38:11Z",
-      "updatedAt": "2026-12-06T09:54:00Z",
+      "updatedAt": "2026-12-09T06:28:05Z",
       "licenseName": "GPL-3.0",
       "topics": [
         "android",
@@ -113,6 +145,29 @@
         "music-player"
       ],
       "openIssuesCount": 0,
+      "closedIssuesCount": 0
+    },
+    {
+      "id": "1487821385",
+      "name": "nds",
+      "nameWithOwner": "Mastersam07/nds",
+      "description": "The Nigerian Design System (NDS) for Flutter. This is an unofficial port.",
+      "url": "https://github.com/Mastersam07/nds",
+      "stargazerCount": 6,
+      "forkCount": 0,
+      "languageName": "Dart",
+      "languageColor": null,
+      "ownerLogin": "Mastersam07",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/31275429?v=4",
+      "ownerType": "User",
+      "createdAt": "2026-12-08T01:45:24Z",
+      "updatedAt": "2026-12-08T21:18:55Z",
+      "licenseName": "NOASSERTION",
+      "topics": [
+        "design-system",
+        "flutter"
+      ],
+      "openIssuesCount": 1,
       "closedIssuesCount": 0
     }
   ]
