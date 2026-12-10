@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-09T17:53:51Z",
+  "generatedAt": "2026-12-10T19:36:59Z",
   "topic": "data-science",
-  "totalCount": 3,
+  "totalCount": 2,
   "repos": [
     {
       "id": "1486012502",
@@ -9,15 +9,15 @@
       "nameWithOwner": "Future-Proof-DS/mlops-for-data-scientists",
       "description": "Free MLOps course for data scientists. A hands-on mini course in 5 parts, from notebook to production: uv, FastAPI, Docker, MLflow, GitHub Actions and Evidently.",
       "url": "https://github.com/Future-Proof-DS/mlops-for-data-scientists",
-      "stargazerCount": 100,
-      "forkCount": 17,
+      "stargazerCount": 126,
+      "forkCount": 18,
       "languageName": "Python",
       "languageColor": null,
       "ownerLogin": "Future-Proof-DS",
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/232044963?v=4",
       "ownerType": "Organization",
       "createdAt": "2026-12-06T17:03:52Z",
-      "updatedAt": "2026-12-09T17:52:01Z",
+      "updatedAt": "2026-12-10T18:49:48Z",
       "licenseName": "MIT",
       "topics": [
         "ci-cd",
@@ -42,37 +42,6 @@
         "uv"
       ],
       "openIssuesCount": 1,
-      "closedIssuesCount": 0
-    },
-    {
-      "id": "1482624131",
-      "name": "QuireAi",
-      "nameWithOwner": "jwuthri-cloud/QuireAi",
-      "description": "An AI-native notebook IDE for Jupyter. Claude, Codex or opencode read your live kernel state, edit and run cells, and try approaches in parallel. Plus a step debugger, variables explorer, Git with diffs, terminal, rich outputs, widgets, find and replace, and export. Local, plain .ipynb.",
-      "url": "https://github.com/jwuthri-cloud/QuireAi",
-      "stargazerCount": 92,
-      "forkCount": 1,
-      "languageName": "Python",
-      "languageColor": null,
-      "ownerLogin": "jwuthri-cloud",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/341043007?v=4",
-      "ownerType": "User",
-      "createdAt": "2026-12-03T20:01:52Z",
-      "updatedAt": "2026-12-07T05:39:28Z",
-      "licenseName": "MIT",
-      "topics": [
-        "ai",
-        "ai-agents",
-        "claude",
-        "data-science",
-        "ipynb",
-        "jupyter",
-        "jupyter-kernel",
-        "llm",
-        "notebook",
-        "python"
-      ],
-      "openIssuesCount": 0,
       "closedIssuesCount": 0
     },
     {

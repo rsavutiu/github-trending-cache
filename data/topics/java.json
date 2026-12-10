@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-09T17:53:51Z",
+  "generatedAt": "2026-12-10T19:36:59Z",
   "topic": "java",
-  "totalCount": 5,
+  "totalCount": 6,
   "repos": [
     {
       "id": "1487567547",
@@ -9,15 +9,15 @@
       "nameWithOwner": "htsecurity/movil-abuelos",
       "description": "📱 AbueloOS: el móvil que tus abuelos sí saben usar. Android con botones gigantes y las caras de la familia, y una app (iPhone o Android) para cuidarlo a distancia. Gratis y open source (MIT).",
       "url": "https://github.com/htsecurity/movil-abuelos",
-      "stargazerCount": 140,
-      "forkCount": 21,
+      "stargazerCount": 153,
+      "forkCount": 24,
       "languageName": "Java",
       "languageColor": null,
       "ownerLogin": "htsecurity",
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/333794054?v=4",
       "ownerType": "User",
       "createdAt": "2026-12-07T20:22:43Z",
-      "updatedAt": "2026-12-09T17:23:45Z",
+      "updatedAt": "2026-12-10T18:10:49Z",
       "licenseName": "MIT",
       "topics": [
         "abuelos",
@@ -41,7 +41,7 @@
         "supabase",
         "swiftui"
       ],
-      "openIssuesCount": 7,
+      "openIssuesCount": 3,
       "closedIssuesCount": 0
     },
     {
@@ -50,7 +50,7 @@
       "nameWithOwner": "jcrimsontide/CTQC",
       "description": "CTQC (Crimsontide Quantum Cryptographic) — Anti-monoculture post-quantum encryption in pure, memory-safe, embedded-ready Rust with C/C++, Python, JS/TS WASM & Java 22–25 FFM SDKs, ProVerif 2.05 proofs & 9/9 dudect. By CrimsontideAI Limited in Kingston, Jamaica.",
       "url": "https://github.com/jcrimsontide/CTQC",
-      "stargazerCount": 74,
+      "stargazerCount": 75,
       "forkCount": 0,
       "languageName": "Rust",
       "languageColor": null,
@@ -58,7 +58,7 @@
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/278200689?v=4",
       "ownerType": "Organization",
       "createdAt": "2026-12-08T02:13:37Z",
-      "updatedAt": "2026-12-09T17:16:32Z",
+      "updatedAt": "2026-12-09T21:05:15Z",
       "licenseName": "NOASSERTION",
       "topics": [
         "c-abi",
@@ -77,7 +77,7 @@
         "typescript",
         "webassembly"
       ],
-      "openIssuesCount": 0,
+      "openIssuesCount": 1,
       "closedIssuesCount": 0
     },
     {
@@ -166,6 +166,37 @@
         "typescript",
         "ui-library",
         "webgl"
+      ],
+      "openIssuesCount": 0,
+      "closedIssuesCount": 0
+    },
+    {
+      "id": "1484936209",
+      "name": "xerife-desk-android",
+      "nameWithOwner": "XerifeTech-code/xerife-desk-android",
+      "description": "Use o celular Android como um PC no monitor: janelas, barra de tarefas, Launchpad, widgets, Central de controle e mapa de teclas para jogos sem atraso. App Android + programa do Windows. Grátis e em português. Criado por Xerife Tech.",
+      "url": "https://github.com/XerifeTech-code/xerife-desk-android",
+      "stargazerCount": 6,
+      "forkCount": 1,
+      "languageName": "Java",
+      "languageColor": null,
+      "ownerLogin": "XerifeTech-code",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/348937868?v=4",
+      "ownerType": "User",
+      "createdAt": "2026-12-05T17:30:33Z",
+      "updatedAt": "2026-12-10T12:36:11Z",
+      "licenseName": null,
+      "topics": [
+        "android",
+        "csharp",
+        "desktop-mode",
+        "java",
+        "keymapper",
+        "launcher",
+        "pc-mode",
+        "pt-br",
+        "scrcpy",
+        "windows"
       ],
       "openIssuesCount": 0,
       "closedIssuesCount": 0

@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-09T17:53:51Z",
+  "generatedAt": "2026-12-10T19:36:59Z",
   "topic": "nextjs",
-  "totalCount": 20,
+  "totalCount": 21,
   "repos": [
     {
       "id": "1484321849",
@@ -9,7 +9,7 @@
       "nameWithOwner": "nazribenla/jastxmarket",
       "description": "JASTX Market - AI-native quantitative trading system by NOKI Research Group. Project Home: https://jastx.com | Trading Portal: https://www.jastxmarket.com/ |Born from the Core DNA of TradingView. Pioneering the AI Era of Global Quantitative Trading.",
       "url": "https://github.com/nazribenla/jastxmarket",
-      "stargazerCount": 220,
+      "stargazerCount": 221,
       "forkCount": 2,
       "languageName": "TypeScript",
       "languageColor": null,
@@ -17,7 +17,7 @@
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/272115979?v=4",
       "ownerType": "User",
       "createdAt": "2026-12-05T05:08:53Z",
-      "updatedAt": "2026-12-07T05:10:40Z",
+      "updatedAt": "2026-12-09T19:29:21Z",
       "licenseName": "MIT",
       "topics": [
         "ai-agents",
@@ -37,6 +37,29 @@
         "us-stocks"
       ],
       "openIssuesCount": 0,
+      "closedIssuesCount": 0
+    },
+    {
+      "id": "1485672625",
+      "name": "winkfold",
+      "nameWithOwner": "AdityaKodez/winkfold",
+      "description": "Winkfold avatar studio and SVG avatar library",
+      "url": "https://github.com/AdityaKodez/winkfold",
+      "stargazerCount": 128,
+      "forkCount": 5,
+      "languageName": "TypeScript",
+      "languageColor": null,
+      "ownerLogin": "AdityaKodez",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/91722397?v=4",
+      "ownerType": "User",
+      "createdAt": "2026-12-06T11:04:59Z",
+      "updatedAt": "2026-12-10T19:10:33Z",
+      "licenseName": "MIT",
+      "topics": [
+        "avatars",
+        "nextjs"
+      ],
+      "openIssuesCount": 2,
       "closedIssuesCount": 0
     },
     {
@@ -122,35 +145,12 @@
       "closedIssuesCount": 0
     },
     {
-      "id": "1485672625",
-      "name": "winkfold",
-      "nameWithOwner": "AdityaKodez/winkfold",
-      "description": "Winkfold avatar studio and SVG avatar library",
-      "url": "https://github.com/AdityaKodez/winkfold",
-      "stargazerCount": 60,
-      "forkCount": 2,
-      "languageName": "TypeScript",
-      "languageColor": null,
-      "ownerLogin": "AdityaKodez",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/91722397?v=4",
-      "ownerType": "User",
-      "createdAt": "2026-12-06T11:04:59Z",
-      "updatedAt": "2026-12-09T17:54:07Z",
-      "licenseName": null,
-      "topics": [
-        "avatars",
-        "nextjs"
-      ],
-      "openIssuesCount": 0,
-      "closedIssuesCount": 0
-    },
-    {
       "id": "1486609802",
       "name": "getfoss",
       "nameWithOwner": "Setups-Works/getfoss",
       "description": "GetFoss: a Play Store-style catalog of free and open-source apps for Android, iOS, Windows, macOS, Linux and the web, built on the GitHub API",
       "url": "https://github.com/Setups-Works/getfoss",
-      "stargazerCount": 52,
+      "stargazerCount": 53,
       "forkCount": 2,
       "languageName": "TypeScript",
       "languageColor": null,
@@ -158,7 +158,7 @@
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/324016129?v=4",
       "ownerType": "Organization",
       "createdAt": "2026-12-07T05:56:17Z",
-      "updatedAt": "2026-12-09T07:49:25Z",
+      "updatedAt": "2026-12-10T08:56:53Z",
       "licenseName": "MIT",
       "topics": [
         "app-store",
@@ -168,32 +168,6 @@
         "open-source"
       ],
       "openIssuesCount": 10,
-      "closedIssuesCount": 0
-    },
-    {
-      "id": "1487278050",
-      "name": "DLSS5LABR",
-      "nameWithOwner": "PillarMooseRank/DLSS5LABR",
-      "description": null,
-      "url": "https://github.com/PillarMooseRank/DLSS5LABR",
-      "stargazerCount": 51,
-      "forkCount": 0,
-      "languageName": "Java",
-      "languageColor": null,
-      "ownerLogin": "PillarMooseRank",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/337351280?v=4",
-      "ownerType": "User",
-      "createdAt": "2026-12-07T16:02:10Z",
-      "updatedAt": "2026-12-08T07:05:04Z",
-      "licenseName": null,
-      "topics": [
-        "nextjs",
-        "rust-no-recoil-free",
-        "rust-treasures",
-        "rusthacks",
-        "windows"
-      ],
-      "openIssuesCount": 0,
       "closedIssuesCount": 0
     },
     {
@@ -230,7 +204,7 @@
       "nameWithOwner": "YujxZJCN/HiDesign",
       "description": "Open-source prototyping workspace for product teams — from rough ideas to live HTML.",
       "url": "https://github.com/YujxZJCN/HiDesign",
-      "stargazerCount": 34,
+      "stargazerCount": 35,
       "forkCount": 0,
       "languageName": "TypeScript",
       "languageColor": null,
@@ -238,7 +212,7 @@
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/46392855?v=4",
       "ownerType": "User",
       "createdAt": "2026-12-06T06:52:53Z",
-      "updatedAt": "2026-12-08T07:36:41Z",
+      "updatedAt": "2026-12-10T05:54:26Z",
       "licenseName": "Apache-2.0",
       "topics": [
         "ai-agent",
@@ -265,7 +239,7 @@
       "nameWithOwner": "cwdaniel/medvault",
       "description": "Local, private imaging workstation for your own CT, MRI and X-ray discs: import DICOM, view in 2D and 3D, map organs and brain structures (TotalSegmentator, SynthSeg), and get plain-language AI notes from local models via Ollama. One docker compose up, and nothing leaves your PC.",
       "url": "https://github.com/cwdaniel/medvault",
-      "stargazerCount": 21,
+      "stargazerCount": 34,
       "forkCount": 3,
       "languageName": "Python",
       "languageColor": null,
@@ -273,7 +247,7 @@
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/16778973?v=4",
       "ownerType": "User",
       "createdAt": "2026-12-09T00:24:03Z",
-      "updatedAt": "2026-12-09T17:38:41Z",
+      "updatedAt": "2026-12-10T01:39:51Z",
       "licenseName": "AGPL-3.0",
       "topics": [
         "ct-scan",
@@ -296,45 +270,20 @@
       "closedIssuesCount": 0
     },
     {
-      "id": "1485325807",
-      "name": "SlugcatInMyWebsite",
-      "nameWithOwner": "TristanPinzari/SlugcatInMyWebsite",
-      "description": "Rain World's Slugcats living on a web page: they run, climb, jump and use their abilities on page elements. A C# Slugcat simulation compiled to WebAssembly, with a Next.js front end.",
-      "url": "https://github.com/TristanPinzari/SlugcatInMyWebsite",
-      "stargazerCount": 19,
-      "forkCount": 1,
-      "languageName": "C#",
-      "languageColor": null,
-      "ownerLogin": "TristanPinzari",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/138397262?v=4",
-      "ownerType": "User",
-      "createdAt": "2026-12-06T02:49:09Z",
-      "updatedAt": "2026-12-09T15:43:14Z",
-      "licenseName": "NOASSERTION",
-      "topics": [
-        "nextjs",
-        "rain-world",
-        "slugcat",
-        "webassembly"
-      ],
-      "openIssuesCount": 1,
-      "closedIssuesCount": 0
-    },
-    {
       "id": "1486338433",
       "name": "openjellykit",
       "nameWithOwner": "OpenJellyKit/openjellykit",
       "description": "800+ private, offline-first browser tools (PDFs, images, audio, video, code, data, text, calculators) — runs 100% locally with zero uploads.",
       "url": "https://github.com/OpenJellyKit/openjellykit",
-      "stargazerCount": 18,
-      "forkCount": 2,
+      "stargazerCount": 23,
+      "forkCount": 4,
       "languageName": "TypeScript",
       "languageColor": null,
       "ownerLogin": "OpenJellyKit",
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/365791330?v=4",
       "ownerType": "Organization",
       "createdAt": "2026-12-06T23:51:53Z",
-      "updatedAt": "2026-12-09T15:37:03Z",
+      "updatedAt": "2026-12-10T19:15:27Z",
       "licenseName": "MIT",
       "topics": [
         "browser-tools",
@@ -349,6 +298,89 @@
         "webassembly"
       ],
       "openIssuesCount": 1,
+      "closedIssuesCount": 0
+    },
+    {
+      "id": "1488393275",
+      "name": "xg-dsh-picks",
+      "nameWithOwner": "Snailclimb/xg-dsh-picks",
+      "description": "我用 Codex 和 Antigravity 花了三天，把 DeepSeek Harness 插件推荐站从想法做到了上线。配套教程会拆解完整的 AI 编程流程，从定需求、写页面、接后台，到让两个 Agent 一起评审部署方案。",
+      "url": "https://github.com/Snailclimb/xg-dsh-picks",
+      "stargazerCount": 21,
+      "forkCount": 0,
+      "languageName": "TypeScript",
+      "languageColor": null,
+      "ownerLogin": "Snailclimb",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/29880145?v=4",
+      "ownerType": "User",
+      "createdAt": "2026-12-08T11:52:17Z",
+      "updatedAt": "2026-12-10T10:06:42Z",
+      "licenseName": "MIT",
+      "topics": [
+        "ai-coding",
+        "antigravity",
+        "codex",
+        "deepseek",
+        "deepseek-harness",
+        "nextjs",
+        "plugin-directory",
+        "typescript"
+      ],
+      "openIssuesCount": 0,
+      "closedIssuesCount": 0
+    },
+    {
+      "id": "1485325807",
+      "name": "SlugcatInMyWebsite",
+      "nameWithOwner": "TristanPinzari/SlugcatInMyWebsite",
+      "description": "Rain World's Slugcats living on a web page: they run, climb, jump and use their abilities on page elements. A C# Slugcat simulation compiled to WebAssembly, with a Next.js front end.",
+      "url": "https://github.com/TristanPinzari/SlugcatInMyWebsite",
+      "stargazerCount": 20,
+      "forkCount": 1,
+      "languageName": "C#",
+      "languageColor": null,
+      "ownerLogin": "TristanPinzari",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/138397262?v=4",
+      "ownerType": "User",
+      "createdAt": "2026-12-06T02:49:09Z",
+      "updatedAt": "2026-12-09T18:33:46Z",
+      "licenseName": "NOASSERTION",
+      "topics": [
+        "nextjs",
+        "rain-world",
+        "slugcat",
+        "webassembly"
+      ],
+      "openIssuesCount": 0,
+      "closedIssuesCount": 0
+    },
+    {
+      "id": "1490986735",
+      "name": "sonnely",
+      "nameWithOwner": "sonnelyapp/sonnely",
+      "description": "Open-source Apple Music desktop client for Windows, Mac and Linux",
+      "url": "https://github.com/sonnelyapp/sonnely",
+      "stargazerCount": 19,
+      "forkCount": 0,
+      "languageName": "TypeScript",
+      "languageColor": null,
+      "ownerLogin": "sonnelyapp",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/367295774?v=4",
+      "ownerType": "Organization",
+      "createdAt": "2026-12-10T07:59:30Z",
+      "updatedAt": "2026-12-10T14:39:12Z",
+      "licenseName": "AGPL-3.0",
+      "topics": [
+        "apple-music",
+        "desktop-app",
+        "music-player",
+        "nextjs",
+        "open-source",
+        "react",
+        "tauri",
+        "typescript"
+      ],
+      "openIssuesCount": 8,
       "closedIssuesCount": 0
     },
     {
@@ -398,15 +430,15 @@
       "nameWithOwner": "bytesmiracle/LuminaTV",
       "description": "光影 · LuminaTV — 沉浸式聚合影视与全球电视直播平台（双主题美学 / 每日自动源巡检 / 跨平台绿色便携桌面版）",
       "url": "https://github.com/bytesmiracle/LuminaTV",
-      "stargazerCount": 12,
-      "forkCount": 4,
+      "stargazerCount": 13,
+      "forkCount": 5,
       "languageName": "TypeScript",
       "languageColor": null,
       "ownerLogin": "bytesmiracle",
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/294815676?v=4",
       "ownerType": "User",
       "createdAt": "2026-12-08T08:27:30Z",
-      "updatedAt": "2026-12-09T16:02:30Z",
+      "updatedAt": "2026-12-10T11:30:16Z",
       "licenseName": "AGPL-3.0",
       "topics": [
         "desktop-app",
@@ -416,6 +448,33 @@
         "self-hosted",
         "streaming",
         "video-player"
+      ],
+      "openIssuesCount": 0,
+      "closedIssuesCount": 0
+    },
+    {
+      "id": "1489445945",
+      "name": "my-linkedin-studio",
+      "nameWithOwner": "MRMANASRAKHOLIA/my-linkedin-studio",
+      "description": "My LinkedIn Studio — AI-assisted LinkedIn content studio (Next.js 16 + Supabase + Vercel)",
+      "url": "https://github.com/MRMANASRAKHOLIA/my-linkedin-studio",
+      "stargazerCount": 11,
+      "forkCount": 0,
+      "languageName": "TypeScript",
+      "languageColor": null,
+      "ownerLogin": "MRMANASRAKHOLIA",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/224123494?v=4",
+      "ownerType": "User",
+      "createdAt": "2026-12-09T05:50:38Z",
+      "updatedAt": "2026-12-10T13:37:44Z",
+      "licenseName": null,
+      "topics": [
+        "ai",
+        "content-automation",
+        "linkedin",
+        "nextjs",
+        "supabase",
+        "typescript"
       ],
       "openIssuesCount": 0,
       "closedIssuesCount": 0
@@ -479,40 +538,13 @@
       "closedIssuesCount": 0
     },
     {
-      "id": "1489445945",
-      "name": "my-linkedin-studio",
-      "nameWithOwner": "MRMANASRAKHOLIA/my-linkedin-studio",
-      "description": "My LinkedIn Studio — AI-assisted LinkedIn content studio (Next.js 16 + Supabase + Vercel)",
-      "url": "https://github.com/MRMANASRAKHOLIA/my-linkedin-studio",
-      "stargazerCount": 8,
-      "forkCount": 0,
-      "languageName": "TypeScript",
-      "languageColor": null,
-      "ownerLogin": "MRMANASRAKHOLIA",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/224123494?v=4",
-      "ownerType": "User",
-      "createdAt": "2026-12-09T05:50:38Z",
-      "updatedAt": "2026-12-09T15:31:31Z",
-      "licenseName": null,
-      "topics": [
-        "ai",
-        "content-automation",
-        "linkedin",
-        "nextjs",
-        "supabase",
-        "typescript"
-      ],
-      "openIssuesCount": 0,
-      "closedIssuesCount": 0
-    },
-    {
       "id": "1488695572",
       "name": "inwitness",
       "nameWithOwner": "phuryn/inwitness",
       "description": "Free e-signature for small organizations: send PDFs and Word documents for signature and get a sealed signed PDF with a certificate of completion.",
       "url": "https://github.com/phuryn/inwitness",
       "stargazerCount": 8,
-      "forkCount": 0,
+      "forkCount": 1,
       "languageName": "TypeScript",
       "languageColor": null,
       "ownerLogin": "phuryn",
@@ -622,7 +654,7 @@
         "startups",
         "supabase"
       ],
-      "openIssuesCount": 2,
+      "openIssuesCount": 1,
       "closedIssuesCount": 0
     }
   ]
