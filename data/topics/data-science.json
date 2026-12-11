@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-10T19:36:59Z",
+  "generatedAt": "2026-12-11T20:48:28Z",
   "topic": "data-science",
-  "totalCount": 2,
+  "totalCount": 3,
   "repos": [
     {
       "id": "1486012502",
@@ -9,15 +9,15 @@
       "nameWithOwner": "Future-Proof-DS/mlops-for-data-scientists",
       "description": "Free MLOps course for data scientists. A hands-on mini course in 5 parts, from notebook to production: uv, FastAPI, Docker, MLflow, GitHub Actions and Evidently.",
       "url": "https://github.com/Future-Proof-DS/mlops-for-data-scientists",
-      "stargazerCount": 126,
-      "forkCount": 18,
+      "stargazerCount": 136,
+      "forkCount": 19,
       "languageName": "Python",
       "languageColor": null,
       "ownerLogin": "Future-Proof-DS",
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/232044963?v=4",
       "ownerType": "Organization",
       "createdAt": "2026-12-06T17:03:52Z",
-      "updatedAt": "2026-12-10T18:49:48Z",
+      "updatedAt": "2026-12-11T19:32:42Z",
       "licenseName": "MIT",
       "topics": [
         "ci-cd",
@@ -83,6 +83,37 @@
         "xbrl"
       ],
       "openIssuesCount": 0,
+      "closedIssuesCount": 0
+    },
+    {
+      "id": "1485970163",
+      "name": "notebook-exorcist",
+      "nameWithOwner": "himanshu5trpth/notebook-exorcist",
+      "description": "Banish the ghost of In [42] from Jupyter notebooks with cross-cell AST def-use linting, isolated top-to-bottom kernel re-runs, tolerance-aware output diffs, and offline HTML Exorcism Dossiers.",
+      "url": "https://github.com/himanshu5trpth/notebook-exorcist",
+      "stargazerCount": 6,
+      "forkCount": 0,
+      "languageName": "Python",
+      "languageColor": null,
+      "ownerLogin": "himanshu5trpth",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/65501237?v=4",
+      "ownerType": "User",
+      "createdAt": "2026-12-06T16:21:51Z",
+      "updatedAt": "2026-12-11T17:29:19Z",
+      "licenseName": "MIT",
+      "topics": [
+        "ai-agent-skill",
+        "antigravity-plugin",
+        "claude-plugin",
+        "codex-skill",
+        "data-science",
+        "ipynb",
+        "jupyter-notebook",
+        "python-cli",
+        "reproducibility",
+        "static-analysis"
+      ],
+      "openIssuesCount": 5,
       "closedIssuesCount": 0
     }
   ]
