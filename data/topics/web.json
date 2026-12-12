@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-11T20:48:28Z",
+  "generatedAt": "2026-12-12T19:34:32Z",
   "topic": "web",
-  "totalCount": 3,
+  "totalCount": 2,
   "repos": [
     {
       "id": "1489228054",
@@ -65,46 +65,6 @@
         "mobile",
         "reddit-alternative",
         "web"
-      ],
-      "openIssuesCount": 0,
-      "closedIssuesCount": 0
-    },
-    {
-      "id": "1484792771",
-      "name": "leanai",
-      "nameWithOwner": "ccc-lean/leanai",
-      "description": "leanai — All-in-One AI: making Lean a general-purpose language",
-      "url": "https://github.com/ccc-lean/leanai",
-      "stargazerCount": 8,
-      "forkCount": 1,
-      "languageName": "Lean",
-      "languageColor": null,
-      "ownerLogin": "ccc-lean",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/248092552?v=4",
-      "ownerType": "Organization",
-      "createdAt": "2026-12-05T14:58:17Z",
-      "updatedAt": "2026-12-11T09:04:45Z",
-      "licenseName": "MIT",
-      "topics": [
-        "ai",
-        "database",
-        "expert",
-        "game",
-        "gui",
-        "gym",
-        "image",
-        "ir",
-        "machine-learning",
-        "neural",
-        "nn",
-        "numeric",
-        "numpy",
-        "plot",
-        "rstat",
-        "sympy",
-        "tensor",
-        "web",
-        "world"
       ],
       "openIssuesCount": 0,
       "closedIssuesCount": 0

@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-11T20:48:28Z",
+  "generatedAt": "2026-12-12T19:34:32Z",
   "topic": "go",
-  "totalCount": 9,
+  "totalCount": 11,
   "repos": [
     {
       "id": "1485296910",
@@ -43,7 +43,7 @@
       "description": "非官方奇瑞云端车辆 SDK：Python、Go、PHP、Swift、Kotlin、ArkTS 六端封装，MIT，不含蓝牙钥匙实现。",
       "url": "https://github.com/q10283245/chery-cloud-sdk",
       "stargazerCount": 44,
-      "forkCount": 24,
+      "forkCount": 25,
       "languageName": "Python",
       "languageColor": null,
       "ownerLogin": "q10283245",
@@ -63,7 +63,7 @@
         "swift",
         "vehicle"
       ],
-      "openIssuesCount": 2,
+      "openIssuesCount": 1,
       "closedIssuesCount": 0
     },
     {
@@ -72,15 +72,15 @@
       "nameWithOwner": "versatile-sh/vxc",
       "description": "vxc: high-performance Go tools. Fast Go linter and formatter, compatible with golangci-lint, gofmt and goimports. Docs: vxc.versatile.sh",
       "url": "https://github.com/versatile-sh/vxc",
-      "stargazerCount": 32,
-      "forkCount": 0,
+      "stargazerCount": 33,
+      "forkCount": 2,
       "languageName": "Go",
       "languageColor": null,
       "ownerLogin": "versatile-sh",
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/351173853?v=4",
       "ownerType": "Organization",
       "createdAt": "2026-12-08T18:01:46Z",
-      "updatedAt": "2026-12-11T20:25:59Z",
+      "updatedAt": "2026-12-11T21:09:33Z",
       "licenseName": "MIT",
       "topics": [
         "cli",
@@ -99,7 +99,7 @@
         "performance",
         "static-analysis"
       ],
-      "openIssuesCount": 8,
+      "openIssuesCount": 16,
       "closedIssuesCount": 0
     },
     {
@@ -167,7 +167,7 @@
         "self-hosted",
         "trailers"
       ],
-      "openIssuesCount": 0,
+      "openIssuesCount": 1,
       "closedIssuesCount": 0
     },
     {
@@ -176,7 +176,7 @@
       "nameWithOwner": "ChengAoShen/Gophony",
       "description": "The native desktop app YouTube Music never had. GPU-drawn, ~20 MB, zero Electron.",
       "url": "https://github.com/ChengAoShen/Gophony",
-      "stargazerCount": 18,
+      "stargazerCount": 19,
       "forkCount": 1,
       "languageName": "Go",
       "languageColor": null,
@@ -184,7 +184,7 @@
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/68673559?v=4",
       "ownerType": "User",
       "createdAt": "2026-12-06T04:34:16Z",
-      "updatedAt": "2026-12-10T04:10:30Z",
+      "updatedAt": "2026-12-12T07:28:05Z",
       "licenseName": "MIT",
       "topics": [
         "desktop-app",
@@ -241,6 +241,35 @@
       "closedIssuesCount": 0
     },
     {
+      "id": "1493725578",
+      "name": "jimo",
+      "nameWithOwner": "nsgo-dev/jimo",
+      "description": "A native Markdown editor for macOS, built with Go and NSGo. Write with live formatting or use the CLI to export HTML, extract outlines and count characters.",
+      "url": "https://github.com/nsgo-dev/jimo",
+      "stargazerCount": 10,
+      "forkCount": 2,
+      "languageName": "Go",
+      "languageColor": null,
+      "ownerLogin": "nsgo-dev",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/355744321?v=4",
+      "ownerType": "Organization",
+      "createdAt": "2026-12-12T09:25:47Z",
+      "updatedAt": "2026-12-12T18:09:06Z",
+      "licenseName": null,
+      "topics": [
+        "apple-silicon",
+        "cli",
+        "go",
+        "macos",
+        "markdown",
+        "markdown-editor",
+        "nsgo",
+        "tanstack-start"
+      ],
+      "openIssuesCount": 1,
+      "closedIssuesCount": 0
+    },
+    {
       "id": "1485751099",
       "name": "codna",
       "nameWithOwner": "Co-DNA/codna",
@@ -277,7 +306,7 @@
       "nameWithOwner": "kitze/laravel-go-socialite",
       "description": "OAuth 2.0 PKCE S256 social login drivers (GitHub, Google, Discord, GitLab, Linear, X), signed state cookies, and encrypted social account linking for Laravel for Go.",
       "url": "https://github.com/kitze/laravel-go-socialite",
-      "stargazerCount": 6,
+      "stargazerCount": 7,
       "forkCount": 0,
       "languageName": "Go",
       "languageColor": null,
@@ -285,7 +314,7 @@
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/1160594?v=4",
       "ownerType": "User",
       "createdAt": "2026-12-06T07:04:07Z",
-      "updatedAt": "2026-12-08T16:26:39Z",
+      "updatedAt": "2026-12-12T11:36:58Z",
       "licenseName": "MIT",
       "topics": [
         "authentication",
@@ -296,6 +325,30 @@
         "oauth2",
         "pkce",
         "social-login"
+      ],
+      "openIssuesCount": 0,
+      "closedIssuesCount": 0
+    },
+    {
+      "id": "1486310700",
+      "name": "daifuku",
+      "nameWithOwner": "IMetZach/daifuku",
+      "description": "A pure Go, cgo-free terminal UI inspired by notcurses: planes, terminfo, Unicode width, opt-in mouse, widgets, graphics.",
+      "url": "https://github.com/IMetZach/daifuku",
+      "stargazerCount": 6,
+      "forkCount": 0,
+      "languageName": "Go",
+      "languageColor": null,
+      "ownerLogin": "IMetZach",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/6292078?v=4",
+      "ownerType": "User",
+      "createdAt": "2026-12-06T23:08:43Z",
+      "updatedAt": "2026-12-12T07:16:48Z",
+      "licenseName": "MIT",
+      "topics": [
+        "go",
+        "terminal",
+        "tui"
       ],
       "openIssuesCount": 0,
       "closedIssuesCount": 0

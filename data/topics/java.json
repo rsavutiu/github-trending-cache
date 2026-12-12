@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-11T20:48:28Z",
+  "generatedAt": "2026-12-12T19:34:32Z",
   "topic": "java",
-  "totalCount": 6,
+  "totalCount": 5,
   "repos": [
     {
       "id": "1487567547",
       "name": "movil-abuelos",
       "nameWithOwner": "htsecurity/movil-abuelos",
-      "description": "📱 AbueloOS: el móvil que tus abuelos sí saben usar. Android con botones gigantes y las caras de la familia, y una app (iPhone o Android) para cuidarlo a distancia. Gratis y open source (MIT).",
+      "description": "AbueloOS turns an Android phone into a photo dialer with reminders. Family members can update contacts from their own phones.",
       "url": "https://github.com/htsecurity/movil-abuelos",
-      "stargazerCount": 167,
-      "forkCount": 27,
+      "stargazerCount": 170,
+      "forkCount": 29,
       "languageName": "Java",
       "languageColor": null,
       "ownerLogin": "htsecurity",
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/333794054?v=4",
       "ownerType": "User",
       "createdAt": "2026-12-07T20:22:43Z",
-      "updatedAt": "2026-12-11T19:53:01Z",
+      "updatedAt": "2026-12-12T19:31:25Z",
       "licenseName": "MIT",
       "topics": [
         "abuelos",
@@ -41,7 +41,7 @@
         "supabase",
         "swiftui"
       ],
-      "openIssuesCount": 6,
+      "openIssuesCount": 7,
       "closedIssuesCount": 0
     },
     {
@@ -114,7 +114,7 @@
       "nameWithOwner": "706412584/android-acs",
       "description": "ACS - Android IDE with Gradle build, terminal, SDK manager and AI assistant",
       "url": "https://github.com/706412584/android-acs",
-      "stargazerCount": 10,
+      "stargazerCount": 13,
       "forkCount": 0,
       "languageName": "Java",
       "languageColor": null,
@@ -122,7 +122,7 @@
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/113168461?v=4",
       "ownerType": "User",
       "createdAt": "2026-12-09T14:20:11Z",
-      "updatedAt": "2026-12-11T12:30:15Z",
+      "updatedAt": "2026-12-12T16:13:26Z",
       "licenseName": "GPL-3.0",
       "topics": [
         "android",
@@ -175,37 +175,6 @@
         "typescript",
         "ui-library",
         "webgl"
-      ],
-      "openIssuesCount": 0,
-      "closedIssuesCount": 0
-    },
-    {
-      "id": "1484936209",
-      "name": "xerife-desk-android",
-      "nameWithOwner": "XerifeTech-code/xerife-desk-android",
-      "description": "Use o celular Android como um PC no monitor: janelas, barra de tarefas, Launchpad, widgets, Central de controle e mapa de teclas para jogos sem atraso. App Android + programa do Windows. Grátis e em português. Criado por Xerife Tech.",
-      "url": "https://github.com/XerifeTech-code/xerife-desk-android",
-      "stargazerCount": 6,
-      "forkCount": 1,
-      "languageName": "Java",
-      "languageColor": null,
-      "ownerLogin": "XerifeTech-code",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/348937868?v=4",
-      "ownerType": "User",
-      "createdAt": "2026-12-05T17:30:33Z",
-      "updatedAt": "2026-12-10T12:36:11Z",
-      "licenseName": null,
-      "topics": [
-        "android",
-        "csharp",
-        "desktop-mode",
-        "java",
-        "keymapper",
-        "launcher",
-        "pc-mode",
-        "pt-br",
-        "scrcpy",
-        "windows"
       ],
       "openIssuesCount": 0,
       "closedIssuesCount": 0
