@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-12T19:34:32Z",
+  "generatedAt": "2026-12-13T19:01:26Z",
   "topic": "java",
-  "totalCount": 5,
+  "totalCount": 6,
   "repos": [
     {
       "id": "1487567547",
@@ -9,15 +9,15 @@
       "nameWithOwner": "htsecurity/movil-abuelos",
       "description": "AbueloOS turns an Android phone into a photo dialer with reminders. Family members can update contacts from their own phones.",
       "url": "https://github.com/htsecurity/movil-abuelos",
-      "stargazerCount": 170,
-      "forkCount": 29,
+      "stargazerCount": 175,
+      "forkCount": 30,
       "languageName": "Java",
       "languageColor": null,
       "ownerLogin": "htsecurity",
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/333794054?v=4",
       "ownerType": "User",
       "createdAt": "2026-12-07T20:22:43Z",
-      "updatedAt": "2026-12-12T19:31:25Z",
+      "updatedAt": "2026-12-13T17:47:27Z",
       "licenseName": "MIT",
       "topics": [
         "abuelos",
@@ -41,7 +41,7 @@
         "supabase",
         "swiftui"
       ],
-      "openIssuesCount": 7,
+      "openIssuesCount": 6,
       "closedIssuesCount": 0
     },
     {
@@ -50,7 +50,7 @@
       "nameWithOwner": "jcrimsontide/CTQC",
       "description": "CTQC (Crimsontide Quantum Cryptographic) — Anti-monoculture post-quantum encryption in pure, memory-safe, embedded-ready Rust with C/C++, Python, JS/TS WASM & Java 22–25 FFM SDKs, ProVerif 2.05 proofs & 9/9 dudect. By CrimsontideAI Limited in Kingston, Jamaica.",
       "url": "https://github.com/jcrimsontide/CTQC",
-      "stargazerCount": 76,
+      "stargazerCount": 75,
       "forkCount": 0,
       "languageName": "Rust",
       "languageColor": null,
@@ -58,7 +58,7 @@
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/278200689?v=4",
       "ownerType": "Organization",
       "createdAt": "2026-12-08T02:13:37Z",
-      "updatedAt": "2026-12-11T15:19:43Z",
+      "updatedAt": "2026-12-13T13:45:40Z",
       "licenseName": "NOASSERTION",
       "topics": [
         "c-abi",
@@ -114,15 +114,15 @@
       "nameWithOwner": "706412584/android-acs",
       "description": "ACS - Android IDE with Gradle build, terminal, SDK manager and AI assistant",
       "url": "https://github.com/706412584/android-acs",
-      "stargazerCount": 13,
-      "forkCount": 0,
+      "stargazerCount": 16,
+      "forkCount": 1,
       "languageName": "Java",
       "languageColor": null,
       "ownerLogin": "706412584",
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/113168461?v=4",
       "ownerType": "User",
       "createdAt": "2026-12-09T14:20:11Z",
-      "updatedAt": "2026-12-12T16:13:26Z",
+      "updatedAt": "2026-12-13T01:50:49Z",
       "licenseName": "GPL-3.0",
       "topics": [
         "android",
@@ -175,6 +175,35 @@
         "typescript",
         "ui-library",
         "webgl"
+      ],
+      "openIssuesCount": 0,
+      "closedIssuesCount": 0
+    },
+    {
+      "id": "1490512739",
+      "name": "pearl",
+      "nameWithOwner": "PaperMC/pearl",
+      "description": "An interactive console for Java servers and other long-running programs.",
+      "url": "https://github.com/PaperMC/pearl",
+      "stargazerCount": 6,
+      "forkCount": 0,
+      "languageName": "Java",
+      "languageColor": null,
+      "ownerLogin": "PaperMC",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/7608950?v=4",
+      "ownerType": "Organization",
+      "createdAt": "2026-12-09T22:17:17Z",
+      "updatedAt": "2026-12-13T13:49:09Z",
+      "licenseName": "MIT",
+      "topics": [
+        "console",
+        "java",
+        "jline",
+        "log4j",
+        "minecraft",
+        "minecraft-server",
+        "papermc",
+        "terminal"
       ],
       "openIssuesCount": 0,
       "closedIssuesCount": 0
