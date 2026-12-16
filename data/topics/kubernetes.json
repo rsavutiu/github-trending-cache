@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T00:18:45Z",
+  "generatedAt": "2026-12-16T15:21:28Z",
   "topic": "kubernetes",
   "totalCount": 7,
   "repos": [
@@ -9,15 +9,15 @@
       "nameWithOwner": "R3DRUN3/loop",
       "description": "Kubernetes-Native Agentic Offensive Framework",
       "url": "https://github.com/R3DRUN3/loop",
-      "stargazerCount": 116,
-      "forkCount": 13,
+      "stargazerCount": 129,
+      "forkCount": 14,
       "languageName": "Python",
       "languageColor": null,
       "ownerLogin": "R3DRUN3",
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/102741679?v=4",
       "ownerType": "User",
       "createdAt": "2026-12-10T09:49:31Z",
-      "updatedAt": "2026-12-16T00:09:34Z",
+      "updatedAt": "2026-12-16T13:54:34Z",
       "licenseName": "Unlicense",
       "topics": [
         "ai-agents",
@@ -60,7 +60,7 @@
       "nameWithOwner": "rtgdgh/Terraform-Provider-K8sconnect",
       "description": "Bootstrap Kubernetes clusters and workloads in a single terraform apply. Surgical patching of existing resources. Multi-cluster support. Powered by Server-Side…",
       "url": "https://github.com/rtgdgh/Terraform-Provider-K8sconnect",
-      "stargazerCount": 17,
+      "stargazerCount": 30,
       "forkCount": 0,
       "languageName": "Go",
       "languageColor": null,
@@ -68,7 +68,7 @@
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/265125453?v=4",
       "ownerType": "User",
       "createdAt": "2026-12-15T13:59:49Z",
-      "updatedAt": "2026-12-15T23:29:53Z",
+      "updatedAt": "2026-12-16T08:30:42Z",
       "licenseName": "Apache-2.0",
       "topics": [
         "kubernetes",

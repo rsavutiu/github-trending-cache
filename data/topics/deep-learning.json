@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-16T00:18:45Z",
+  "generatedAt": "2026-12-16T15:21:28Z",
   "topic": "deep-learning",
-  "totalCount": 6,
+  "totalCount": 7,
   "repos": [
     {
       "id": "1495797867",
@@ -9,15 +9,15 @@
       "nameWithOwner": "Linus-Ma/CryptoPerpML",
       "description": "Deep learning CTA system for cryptocurrency perpetual futures. Quantitative research and systematic trading with PyTorch, walk-forward validation, event-driven backtesting, portfolio risk controls and autonomous cloud paper trading. Includes an offline replay.",
       "url": "https://github.com/Linus-Ma/CryptoPerpML",
-      "stargazerCount": 107,
-      "forkCount": 0,
+      "stargazerCount": 169,
+      "forkCount": 5,
       "languageName": "Python",
       "languageColor": null,
       "ownerLogin": "Linus-Ma",
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/291023461?v=4",
       "ownerType": "User",
       "createdAt": "2026-12-14T04:07:05Z",
-      "updatedAt": "2026-12-16T00:19:49Z",
+      "updatedAt": "2026-12-16T01:47:40Z",
       "licenseName": null,
       "topics": [
         "algorithmic-trading",
@@ -185,6 +185,34 @@
         "machine-learning",
         "mlops",
         "python",
+        "pytorch"
+      ],
+      "openIssuesCount": 0,
+      "closedIssuesCount": 0
+    },
+    {
+      "id": "1491265863",
+      "name": "JKLinenet",
+      "nameWithOwner": "ElyMeteor/JKLinenet",
+      "description": "Lightweight anime lineart extraction model (~8.85M parameters) | 轻量级动漫线稿提取模型",
+      "url": "https://github.com/ElyMeteor/JKLinenet",
+      "stargazerCount": 7,
+      "forkCount": 0,
+      "languageName": "Python",
+      "languageColor": null,
+      "ownerLogin": "ElyMeteor",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/129198384?v=4",
+      "ownerType": "User",
+      "createdAt": "2026-12-10T12:21:08Z",
+      "updatedAt": "2026-12-16T13:46:00Z",
+      "licenseName": "MIT",
+      "topics": [
+        "anime",
+        "computer-vision",
+        "deep-learning",
+        "image-processing",
+        "line-extraction",
+        "lineart",
         "pytorch"
       ],
       "openIssuesCount": 0,

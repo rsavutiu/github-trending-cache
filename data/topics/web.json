@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-16T00:18:45Z",
+  "generatedAt": "2026-12-16T15:21:28Z",
   "topic": "web",
-  "totalCount": 2,
+  "totalCount": 3,
   "repos": [
     {
       "id": "1490797947",
@@ -9,7 +9,7 @@
       "nameWithOwner": "Hazrat-Ali9/Web-Client-Server-Fundamentals",
       "description": "📔 Web 📒 Client 📚 Server 📙 Fundamentals 📘 is 📗 a 📖 comprehensive 📕educational 📔 dedicated 🦺 to 👔 understanding 👘 the 🩳 technologies 👜 protocols 🛍 architectures 📟 and 🖨 communication 📺 mechanisms 🧲 that 🪣 power 🧿 modern 🧺 web 🪚 applications 🔑",
       "url": "https://github.com/Hazrat-Ali9/Web-Client-Server-Fundamentals",
-      "stargazerCount": 56,
+      "stargazerCount": 57,
       "forkCount": 0,
       "languageName": null,
       "languageColor": null,
@@ -17,7 +17,7 @@
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/122374893?v=4",
       "ownerType": "User",
       "createdAt": "2026-12-10T04:30:32Z",
-      "updatedAt": "2026-12-13T15:58:32Z",
+      "updatedAt": "2026-12-16T13:46:11Z",
       "licenseName": null,
       "topics": [
         "client",
@@ -36,7 +36,7 @@
       "nameWithOwner": "gronxb/bake-native",
       "description": "Cross-platform native UI framework that renders the first frame before JS boots — React or Octane + CSS for iOS, Android, macOS, Windows, and Web.",
       "url": "https://github.com/gronxb/bake-native",
-      "stargazerCount": 21,
+      "stargazerCount": 22,
       "forkCount": 1,
       "languageName": "TypeScript",
       "languageColor": null,
@@ -44,7 +44,7 @@
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/41789633?v=4",
       "ownerType": "User",
       "createdAt": "2026-12-13T10:58:52Z",
-      "updatedAt": "2026-12-15T15:05:10Z",
+      "updatedAt": "2026-12-16T05:17:47Z",
       "licenseName": "Apache-2.0",
       "topics": [
         "android",
@@ -60,6 +60,34 @@
         "windows"
       ],
       "openIssuesCount": 1,
+      "closedIssuesCount": 0
+    },
+    {
+      "id": "1497686375",
+      "name": "coregold-usdt-vcc-one-com-askaida-smb-ai-assistant-ecommerce-website-guide",
+      "nameWithOwner": "bdmdakash348-crypto/coregold-usdt-vcc-one-com-askaida-smb-ai-assistant-ecommerce-website-guide",
+      "description": "2026 年 12 月 15 日，欧洲知名域名与建站托管商 one.com 推出中小企业 AI 助手 AskAida，预计每年帮小微企业节省近 6,000 美元成本——深度拆解跨境独立站卖家与小微工作室在搞定域名、建站、AI 客服与推广时，怎么用 CoreGold 虚拟卡 一卡打通。",
+      "url": "https://github.com/bdmdakash348-crypto/coregold-usdt-vcc-one-com-askaida-smb-ai-assistant-ecommerce-website-guide",
+      "stargazerCount": 12,
+      "forkCount": 0,
+      "languageName": null,
+      "languageColor": null,
+      "ownerLogin": "bdmdakash348-crypto",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/328982272?v=4",
+      "ownerType": "User",
+      "createdAt": "2026-12-15T11:28:56Z",
+      "updatedAt": "2026-12-16T10:29:37Z",
+      "licenseName": null,
+      "topics": [
+        "ai",
+        "apple",
+        "coregold",
+        "google",
+        "saas",
+        "visa",
+        "web"
+      ],
+      "openIssuesCount": 0,
       "closedIssuesCount": 0
     }
   ]

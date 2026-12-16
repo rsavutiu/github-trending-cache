@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T00:18:45Z",
+  "generatedAt": "2026-12-16T15:21:28Z",
   "topic": "data-science",
   "totalCount": 2,
   "repos": [
@@ -9,15 +9,15 @@
       "nameWithOwner": "dmoliveira/scikit-learn-in-rust",
       "description": "Scikit-learn in Rust 🦀 | A personal, experimental machine learning project for learning by doing. Explore interactive 3D models, Rust notebooks and Python examples on GitHub Pages.",
       "url": "https://github.com/dmoliveira/scikit-learn-in-rust",
-      "stargazerCount": 100,
-      "forkCount": 18,
+      "stargazerCount": 103,
+      "forkCount": 19,
       "languageName": "Rust",
       "languageColor": null,
       "ownerLogin": "dmoliveira",
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/4332052?v=4",
       "ownerType": "User",
       "createdAt": "2026-12-13T07:34:16Z",
-      "updatedAt": "2026-12-16T00:12:48Z",
+      "updatedAt": "2026-12-16T12:44:28Z",
       "licenseName": "MIT",
       "topics": [
         "algorithms",
@@ -39,7 +39,7 @@
         "scikit-learn",
         "sklearn"
       ],
-      "openIssuesCount": 32,
+      "openIssuesCount": 21,
       "closedIssuesCount": 0
     },
     {
