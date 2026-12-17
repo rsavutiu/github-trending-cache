@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-16T15:21:28Z",
+  "generatedAt": "2026-12-17T10:56:45Z",
   "topic": "data-science",
-  "totalCount": 2,
+  "totalCount": 1,
   "repos": [
     {
       "id": "1494757820",
@@ -9,7 +9,7 @@
       "nameWithOwner": "dmoliveira/scikit-learn-in-rust",
       "description": "Scikit-learn in Rust 🦀 | A personal, experimental machine learning project for learning by doing. Explore interactive 3D models, Rust notebooks and Python examples on GitHub Pages.",
       "url": "https://github.com/dmoliveira/scikit-learn-in-rust",
-      "stargazerCount": 103,
+      "stargazerCount": 105,
       "forkCount": 19,
       "languageName": "Rust",
       "languageColor": null,
@@ -17,7 +17,7 @@
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/4332052?v=4",
       "ownerType": "User",
       "createdAt": "2026-12-13T07:34:16Z",
-      "updatedAt": "2026-12-16T12:44:28Z",
+      "updatedAt": "2026-12-17T03:40:24Z",
       "licenseName": "MIT",
       "topics": [
         "algorithms",
@@ -39,44 +39,7 @@
         "scikit-learn",
         "sklearn"
       ],
-      "openIssuesCount": 21,
-      "closedIssuesCount": 0
-    },
-    {
-      "id": "1497713631",
-      "name": "ClimateModels.jl",
-      "nameWithOwner": "Runnawaygem/ClimateModels.jl",
-      "description": "Julia interface to climate models + tracked workflow framework",
-      "url": "https://github.com/Runnawaygem/ClimateModels.jl",
-      "stargazerCount": 9,
-      "forkCount": 0,
-      "languageName": "Julia",
-      "languageColor": null,
-      "ownerLogin": "Runnawaygem",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/132330099?v=4",
-      "ownerType": "User",
-      "createdAt": "2026-12-15T11:53:16Z",
-      "updatedAt": "2026-12-15T18:05:37Z",
-      "licenseName": "MIT",
-      "topics": [
-        "atmosphere",
-        "climate",
-        "cmip",
-        "data",
-        "data-science",
-        "earth-observation",
-        "ecco",
-        "git",
-        "interface",
-        "ipcc",
-        "julia",
-        "mitgcm",
-        "modeling",
-        "ocean",
-        "parameters",
-        "workflow"
-      ],
-      "openIssuesCount": 0,
+      "openIssuesCount": 15,
       "closedIssuesCount": 0
     }
   ]
