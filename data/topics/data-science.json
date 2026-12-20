@@ -1,46 +1,6 @@
 {
-  "generatedAt": "2026-12-19T10:00:15Z",
+  "generatedAt": "2026-12-20T10:05:11Z",
   "topic": "data-science",
-  "totalCount": 1,
-  "repos": [
-    {
-      "id": "1494757820",
-      "name": "scikit-learn-in-rust",
-      "nameWithOwner": "dmoliveira/scikit-learn-in-rust",
-      "description": "Scikit-learn in Rust 🦀 | A personal, experimental machine learning project for learning by doing. Explore interactive 3D models, Rust notebooks and Python examples on GitHub Pages.",
-      "url": "https://github.com/dmoliveira/scikit-learn-in-rust",
-      "stargazerCount": 106,
-      "forkCount": 19,
-      "languageName": "Rust",
-      "languageColor": null,
-      "ownerLogin": "dmoliveira",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/4332052?v=4",
-      "ownerType": "User",
-      "createdAt": "2026-12-13T07:34:16Z",
-      "updatedAt": "2026-12-18T11:45:13Z",
-      "licenseName": "MIT",
-      "topics": [
-        "algorithms",
-        "artificial-intelligence",
-        "classification",
-        "clustering",
-        "data-science",
-        "education",
-        "github-pages",
-        "lean4",
-        "machine-learning",
-        "machine-learning-education",
-        "machine-learning-library",
-        "parallel-computing",
-        "pyo3",
-        "python",
-        "regression",
-        "rust",
-        "scikit-learn",
-        "sklearn"
-      ],
-      "openIssuesCount": 18,
-      "closedIssuesCount": 0
-    }
-  ]
+  "totalCount": 0,
+  "repos": []
 }
