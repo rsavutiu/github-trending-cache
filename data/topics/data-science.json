@@ -1,6 +1,37 @@
 {
-  "generatedAt": "2026-12-21T11:45:20Z",
+  "generatedAt": "2026-12-22T11:30:03Z",
   "topic": "data-science",
-  "totalCount": 0,
-  "repos": []
+  "totalCount": 1,
+  "repos": [
+    {
+      "id": "1506092992",
+      "name": "payroll_program_analysis",
+      "nameWithOwner": "lve-qw/payroll_program_analysis",
+      "description": "DANO 2026/2027 project",
+      "url": "https://github.com/lve-qw/payroll_program_analysis",
+      "stargazerCount": 11,
+      "forkCount": 0,
+      "languageName": "Jupyter Notebook",
+      "languageColor": null,
+      "ownerLogin": "lve-qw",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/198487523?v=4",
+      "ownerType": "User",
+      "createdAt": "2026-12-21T19:15:46Z",
+      "updatedAt": "2026-12-22T11:19:49Z",
+      "licenseName": null,
+      "topics": [
+        "analysis",
+        "analytics",
+        "dano",
+        "data",
+        "data-analysis",
+        "data-analytics",
+        "data-science",
+        "data-visualization",
+        "tbank"
+      ],
+      "openIssuesCount": 0,
+      "closedIssuesCount": 0
+    }
+  ]
 }
