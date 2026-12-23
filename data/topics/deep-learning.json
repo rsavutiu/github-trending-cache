@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T11:30:03Z",
+  "generatedAt": "2026-12-23T11:26:39Z",
   "topic": "deep-learning",
   "totalCount": 3,
   "repos": [
@@ -9,7 +9,7 @@
       "nameWithOwner": "mengyangnb/Research-Figure-Studio",
       "description": "把论文变成能逐格修改的科研框架图。A Codex skill and offline figure editor for research papers. Export Python, SVG and PDF.",
       "url": "https://github.com/mengyangnb/Research-Figure-Studio",
-      "stargazerCount": 21,
+      "stargazerCount": 23,
       "forkCount": 3,
       "languageName": "Python",
       "languageColor": null,
@@ -17,7 +17,7 @@
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/182241780?v=4",
       "ownerType": "User",
       "createdAt": "2026-12-19T17:50:28Z",
-      "updatedAt": "2026-12-22T07:25:59Z",
+      "updatedAt": "2026-12-23T09:57:48Z",
       "licenseName": null,
       "topics": [
         "codex-skill",
@@ -38,7 +38,7 @@
       "nameWithOwner": "borchertnad-creator/coregold-usdt-vcc-deep-dive-card-bin-rules-avoid-declines",
       "description": "同样是虚拟卡，为什么 A 卡能丝滑开通 ChatGPT/Claude，B 卡却连绑三次都失败？深度拆解卡 BIN 的地区码、卡属性与场景匹配逻辑，教你在 CoreGold 一步选对高通过率卡段。  Markdown",
       "url": "https://github.com/borchertnad-creator/coregold-usdt-vcc-deep-dive-card-bin-rules-avoid-declines",
-      "stargazerCount": 10,
+      "stargazerCount": 21,
       "forkCount": 0,
       "languageName": null,
       "languageColor": null,
@@ -46,7 +46,7 @@
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/329384395?v=4",
       "ownerType": "User",
       "createdAt": "2026-12-22T05:37:07Z",
-      "updatedAt": "2026-12-22T10:22:54Z",
+      "updatedAt": "2026-12-23T11:20:07Z",
       "licenseName": null,
       "topics": [
         "card",
@@ -85,7 +85,7 @@
         "rattle",
         "verified-software"
       ],
-      "openIssuesCount": 0,
+      "openIssuesCount": 1,
       "closedIssuesCount": 0
     }
   ]
