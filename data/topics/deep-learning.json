@@ -1,15 +1,43 @@
 {
-  "generatedAt": "2026-12-24T11:26:24Z",
+  "generatedAt": "2026-12-25T11:29:46Z",
   "topic": "deep-learning",
-  "totalCount": 4,
+  "totalCount": 5,
   "repos": [
+    {
+      "id": "1510214052",
+      "name": "microgpt-blood",
+      "nameWithOwner": "vixhal-baraiya/microgpt-blood",
+      "description": "The most atomic way to train and inference a GPT in pure, dependency-free Blood",
+      "url": "https://github.com/vixhal-baraiya/microgpt-blood",
+      "stargazerCount": 82,
+      "forkCount": 10,
+      "languageName": null,
+      "languageColor": null,
+      "ownerLogin": "vixhal-baraiya",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/248433309?v=4",
+      "ownerType": "User",
+      "createdAt": "2026-12-24T14:17:46Z",
+      "updatedAt": "2026-12-25T10:46:42Z",
+      "licenseName": "MIT",
+      "topics": [
+        "artificial-intelligence",
+        "blood-lang",
+        "deep-learning",
+        "gpt",
+        "llm",
+        "machine-learning",
+        "microgpt"
+      ],
+      "openIssuesCount": 1,
+      "closedIssuesCount": 0
+    },
     {
       "id": "1509148837",
       "name": "random-forest-regression-tool",
       "nameWithOwner": "woodoobyloka20/random-forest-regression-tool",
       "description": "Random Forest Regression Tool trains ensemble decision-tree models to predict continuous numerical targets, handle non-linear interactions, and rank feature importance. Data scientists and analysts use it to evaluate cross-validation metrics, tune hyperparameters, and export forecasts for tabular datasets.",
       "url": "https://github.com/woodoobyloka20/random-forest-regression-tool",
-      "stargazerCount": 34,
+      "stargazerCount": 55,
       "forkCount": 0,
       "languageName": "Python",
       "languageColor": null,
@@ -17,7 +45,7 @@
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/263885278?v=4",
       "ownerType": "User",
       "createdAt": "2026-12-23T19:35:33Z",
-      "updatedAt": "2026-12-24T10:59:43Z",
+      "updatedAt": "2026-12-24T18:19:28Z",
       "licenseName": "NOASSERTION",
       "topics": [
         "algorithmic-fairness",
@@ -41,7 +69,7 @@
       "nameWithOwner": "mengyangnb/Research-Figure-Studio",
       "description": "把论文变成能逐格修改的科研框架图。A Codex skill and offline figure editor for research papers. Export Python, SVG and PDF.",
       "url": "https://github.com/mengyangnb/Research-Figure-Studio",
-      "stargazerCount": 24,
+      "stargazerCount": 25,
       "forkCount": 3,
       "languageName": "Python",
       "languageColor": null,
@@ -49,7 +77,7 @@
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/182241780?v=4",
       "ownerType": "User",
       "createdAt": "2026-12-19T17:50:28Z",
-      "updatedAt": "2026-12-24T02:23:03Z",
+      "updatedAt": "2026-12-25T06:18:40Z",
       "licenseName": null,
       "topics": [
         "codex-skill",
@@ -117,7 +145,7 @@
         "rattle",
         "verified-software"
       ],
-      "openIssuesCount": 1,
+      "openIssuesCount": 2,
       "closedIssuesCount": 0
     }
   ]
