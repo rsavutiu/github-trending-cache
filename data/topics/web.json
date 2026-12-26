@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T11:29:46Z",
+  "generatedAt": "2026-12-26T10:57:10Z",
   "topic": "web",
   "totalCount": 6,
   "repos": [
@@ -9,7 +9,7 @@
       "nameWithOwner": "alekseevgrigory/mcp-inspector",
       "description": "Mcp Inspector is a debugging tool that connects to MCP servers and shows the tools and resources each one exposes.",
       "url": "https://github.com/alekseevgrigory/mcp-inspector",
-      "stargazerCount": 259,
+      "stargazerCount": 332,
       "forkCount": 0,
       "languageName": "Rust",
       "languageColor": null,
@@ -17,7 +17,7 @@
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/371989449?v=4",
       "ownerType": "User",
       "createdAt": "2026-12-22T23:28:08Z",
-      "updatedAt": "2026-12-25T09:06:37Z",
+      "updatedAt": "2026-12-26T10:47:22Z",
       "licenseName": "NOASSERTION",
       "topics": [
         "beginner-mcp-inspector",
@@ -50,7 +50,7 @@
       "nameWithOwner": "jok0navarro9/browser-use",
       "description": "Browser Use is an open-source Python library from the Browser Use team for driving web browsers with LLM agents, with element extraction and multi-step task execution on Windows.",
       "url": "https://github.com/jok0navarro9/browser-use",
-      "stargazerCount": 257,
+      "stargazerCount": 327,
       "forkCount": 0,
       "languageName": "Rust",
       "languageColor": null,
@@ -58,7 +58,7 @@
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/371983794?v=4",
       "ownerType": "User",
       "createdAt": "2026-12-22T22:50:19Z",
-      "updatedAt": "2026-12-25T09:52:45Z",
+      "updatedAt": "2026-12-26T10:44:30Z",
       "licenseName": "NOASSERTION",
       "topics": [
         "agent",
@@ -91,7 +91,7 @@
       "nameWithOwner": "marina-kaya2000/litserve",
       "description": "LitServe is a Python serving engine that wraps ML models in FastAPI and handles batching, streaming, and GPU workers behind one endpoint.",
       "url": "https://github.com/marina-kaya2000/litserve",
-      "stargazerCount": 255,
+      "stargazerCount": 322,
       "forkCount": 0,
       "languageName": "Rust",
       "languageColor": null,
@@ -99,7 +99,7 @@
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/371987377?v=4",
       "ownerType": "User",
       "createdAt": "2026-12-22T23:37:19Z",
-      "updatedAt": "2026-12-25T09:44:34Z",
+      "updatedAt": "2026-12-26T10:56:26Z",
       "licenseName": "NOASSERTION",
       "topics": [
         "api",
@@ -132,7 +132,7 @@
       "nameWithOwner": "Eduartang/hyperbrowser",
       "description": "Hyperbrowser; cloud browser automation platform for web agents; headless browser sessions, CAPTCHA handling, proxy rotation. Developers and AI agent builders.",
       "url": "https://github.com/Eduartang/hyperbrowser",
-      "stargazerCount": 253,
+      "stargazerCount": 314,
       "forkCount": 0,
       "languageName": "Rust",
       "languageColor": null,
@@ -140,7 +140,7 @@
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/371981753?v=4",
       "ownerType": "User",
       "createdAt": "2026-12-22T22:59:30Z",
-      "updatedAt": "2026-12-25T09:51:48Z",
+      "updatedAt": "2026-12-26T10:56:16Z",
       "licenseName": "NOASSERTION",
       "topics": [
         "browserbase-alternative",
@@ -173,7 +173,7 @@
       "nameWithOwner": "borchertnad-creator/coregold-usdt-vcc-web-vs-app-store-vs-google-play-ai-billing",
       "description": "开通海外 AI 会员到底是在电脑网页端直接输卡号，还是用手机绑 Apple Pay / Google Pay 走应用内购？一张表帮你对比清楚，并附 CoreGold 绑定手机钱包保姆级步骤。",
       "url": "https://github.com/borchertnad-creator/coregold-usdt-vcc-web-vs-app-store-vs-google-play-ai-billing",
-      "stargazerCount": 25,
+      "stargazerCount": 26,
       "forkCount": 0,
       "languageName": null,
       "languageColor": null,
@@ -181,7 +181,7 @@
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/329384395?v=4",
       "ownerType": "User",
       "createdAt": "2026-12-22T07:28:25Z",
-      "updatedAt": "2026-12-23T12:21:01Z",
+      "updatedAt": "2026-12-26T09:29:53Z",
       "licenseName": null,
       "topics": [
         "app",
@@ -200,15 +200,15 @@
       "nameWithOwner": "songoao25/gitgit",
       "description": "Swipe through GitHub like a short-video feed. One repo per screen.",
       "url": "https://github.com/songoao25/gitgit",
-      "stargazerCount": 11,
-      "forkCount": 3,
+      "stargazerCount": 17,
+      "forkCount": 5,
       "languageName": "JavaScript",
       "languageColor": null,
       "ownerLogin": "songoao25",
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/269614376?v=4",
       "ownerType": "User",
       "createdAt": "2026-12-21T04:12:35Z",
-      "updatedAt": "2026-12-25T10:31:46Z",
+      "updatedAt": "2026-12-26T06:47:56Z",
       "licenseName": "NOASSERTION",
       "topics": [
         "cloudflare-pages",
@@ -220,7 +220,7 @@
         "swipe",
         "web"
       ],
-      "openIssuesCount": 6,
+      "openIssuesCount": 21,
       "closedIssuesCount": 0
     }
   ]
